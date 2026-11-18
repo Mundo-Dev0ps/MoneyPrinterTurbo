@@ -19,7 +19,6 @@ from loguru import logger
 import numpy as np
 from moviepy import (
     AudioFileClip,
-    ColorClip,
     CompositeAudioClip,
     CompositeVideoClip,
     ImageClip,
@@ -952,18 +951,14 @@ def _fit_clip_to_canvas(
     scale_factor = min(width_scale, height_scale)
     resized_width = max(1, min(target_width, int(source_width * scale_factor)))
     resized_height = max(1, min(target_height, int(source_height * scale_factor)))
-    background = ColorClip(
-        size=(target_width, target_height), color=(0, 0, 0)
-    ).with_duration(clip.duration)
     resized_clip = clip.resized(
         new_size=(resized_width, resized_height)
     ).with_position("center")
-    # bg_color keeps the composite opaque, so MoviePy does not build and encode
-    # a full-frame transparency mask for every frame.
-    return CompositeVideoClip(
-        [background, resized_clip],
-        size=(target_width, target_height),
-        bg_color=(0, 0, 0),
+    # The composite's own black background is the letterbox canvas. It is
+    # opaque, so MoviePy does not build and encode a full-frame transparency
+    # mask for every frame.
+    return video_effects.OpaqueCompositeVideoClip(
+        [resized_clip], size=(target_width, target_height)
     ).with_duration(clip.duration)
 
 
@@ -1932,39 +1927,9 @@ def generate_video(
                 words_file = os.path.join(
                     os.path.dirname(subtitle_path), "subtitle.srt.words.json"
                 )
-
-            use_dynamic_karaoke = os.path.exists(words_file)
-
-            if use_dynamic_karaoke:
-                logger.info(
-                    "rendering dynamic word-by-word highlighted subtitles (karaoke style)"
-                )
-                active_color = (
-                    getattr(params, "subtitle_active_color", "#FFE600") or "#FFE600"
-                )
-                inactive_color = params.text_fore_color or "#FFFFFF"
-                stroke_color = params.stroke_color or "#000000"
-                stroke_width = params.stroke_width if params.stroke_width else 6
-
-                karaoke_clips = create_dynamic_karaoke_clips(
-                    words_file=words_file,
-                    font_path=font_path,
-                    font_size=params.font_size,
-                    video_width=video_width,
-                    video_height=video_height,
-                    active_color=active_color,
-                    inactive_color=inactive_color,
-                    stroke_color=stroke_color,
-                    stroke_width=stroke_width,
-                    subtitle_position=params.subtitle_position,
-                    custom_position=params.custom_position,
-                    subtitle_animation=getattr(
-                        params, "subtitle_animation", "pop_spring"
-                    ),
-                )
                 if karaoke_clips:
-                    video_clip = CompositeVideoClip(
-                        [video_clip, *karaoke_clips], bg_color=(0, 0, 0)
+                    video_clip = video_effects.OpaqueCompositeVideoClip(
+                        [video_clip, *karaoke_clips]
                     )
                     clip_stack.callback(video_clip.close)
                 else:
@@ -1982,9 +1947,13 @@ def generate_video(
                 for item in sub.subtitles:
                     clip = create_text_clip(subtitle_item=item)
                     text_clips.append(clip)
-                # bg_color makes the composite opaque, avoiding redundant alpha mask calculation.
-                video_clip = CompositeVideoClip(
-                    [video_clip, *text_clips], bg_color=(0, 0, 0)
+                # An opaque background keeps MoviePy from building a full-size mask
+                # composite, which the writer pipes to FFmpeg as an alpha channel
+                # that H.264 drops. The video covers the whole canvas, so the
+                # rendered frames are the same. Each subtitle is blended only
+                # inside its own box instead of over the whole frame.
+                video_clip = video_effects.OpaqueCompositeVideoClip(
+                    [video_clip, *text_clips]
                 )
                 clip_stack.callback(video_clip.close)
 
