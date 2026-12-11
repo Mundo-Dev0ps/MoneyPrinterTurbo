@@ -499,11 +499,24 @@ def build_youtube_post(topic: dict) -> tuple[str, dict]:
     return title, youtube_extra
 
 
+def _build_social_caption(topic: dict, youtube_title: str, target_platforms: list) -> str:
+    """Construye caption con hashtags para TikTok/Instagram sin alterar el título limpio de YouTube."""
+    if not topic.get("youtube_title") or not any(
+        p in ("tiktok", "instagram") for p in target_platforms
+    ):
+        return youtube_title
+    raw_tags = topic.get("tags", [])
+    social_tags = [t for t in raw_tags if t.lower() != "shorts"] or list(raw_tags)
+    tags_str = " ".join(f"#{t}" for t in social_tags)
+    return f"{youtube_title}\n\n{tags_str}".strip() if tags_str else youtube_title
+
+
 def publish_topic_video(
     topic: dict, settings: dict, video_path: str | None = None
 ) -> dict:
     """
-    Sube un video renderizado a las plataformas configuradas (YouTube Shorts).
+    Sube un video renderizado a las plataformas configuradas (YouTube Shorts, Instagram, TikTok).
+    Incluye verificación por request_id y reintento único ante fallos transitorios de red.
     """
     target_video = video_path or topic.get("video_path")
     ups = UploadPostService()
@@ -515,17 +528,50 @@ def publish_topic_video(
         or settings.get("upload_post_username")
     )
     target_platforms = settings.get("platforms", ["youtube"])
+    social_title = _build_social_caption(topic, youtube_title, target_platforms)
     logger.info(
         f"Publicando [{topic.get('id')}] en {target_platforms} con usuario: {target_user}..."
     )
 
-    return ups.upload_video(
-        video_path=target_video,
-        title=youtube_title,
-        platforms=target_platforms,
-        youtube_extra=youtube_extra,
-        user_name=target_user,
+    def _submit():
+        return ups.upload_video(
+            video_path=target_video,
+            title=social_title,
+            platforms=target_platforms,
+            youtube_extra=youtube_extra,
+            user_name=target_user,
+        )
+
+    result = _submit()
+    if result and result.get("success"):
+        return result
+
+    err_text = str((result or {}).get("error", "")).lower()
+    is_transient = any(
+        marker in err_text
+        for marker in ("timed out", "timeout", "connection", "unconfirmed", "429", "500", "502", "503", "504")
     )
+    if not is_transient:
+        return result
+
+    req_id = (result or {}).get("request_id")
+    if req_id:
+        time.sleep(3)
+        status_res = ups.check_status(req_id)
+        remote_status = status_res.get("status") if isinstance(status_res, dict) else None
+        if remote_status == "completed":
+            return ups._with_platform_outcome(
+                {**status_res, "request_id": req_id, "success": True},
+                target_platforms,
+            )
+        if remote_status in {"pending", "queued", "processing", "in_progress"}:
+            return ups._wait_for_upload_completion(req_id, target_platforms)
+
+    logger.warning(
+        f"Reintentando subida de [{topic.get('id')}] tras error transitorio: {(result or {}).get('error')}"
+    )
+    time.sleep(3)
+    return _submit()
 
 
 def publish_rendered_topic(topic_id: str) -> dict:
