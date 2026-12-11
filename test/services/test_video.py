@@ -13,6 +13,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from loguru import logger
+import numpy as np
 from moviepy import (
     ImageClip,
     VideoFileClip,
@@ -609,6 +610,8 @@ class TestVideoService(unittest.TestCase):
         """Two tasks must not overwrite one image render with another duration."""
 
         class FakeImageClip:
+            mask = None
+
             def __init__(self, _path):
                 self.duration = 0
 
@@ -619,8 +622,8 @@ class TestVideoService(unittest.TestCase):
             def with_position(self, _position):
                 return self
 
-            def resized(self, _scale):
-                return self
+            def get_frame(self, _t):
+                return np.zeros((4, 4, 3), dtype=np.uint8)
 
         class FakeCompositeClip:
             def __init__(self, clips):
@@ -647,6 +650,7 @@ class TestVideoService(unittest.TestCase):
 
         class FakeImageClip:
             duration = 0
+            mask = None
 
             def __init__(self, _path):
                 pass
@@ -658,8 +662,8 @@ class TestVideoService(unittest.TestCase):
             def with_position(self, _position):
                 return self
 
-            def resized(self, _scale):
-                return self
+            def get_frame(self, _t):
+                return np.zeros((4, 4, 3), dtype=np.uint8)
 
         writes = 0
 
@@ -687,7 +691,7 @@ class TestVideoService(unittest.TestCase):
             self.assertEqual(Path(output).read_bytes(), b"complete")
             self.assertEqual(
                 sorted(path.name for path in Path(temp_dir).iterdir()),
-                ["image.png.zoom-5.mp4"],
+                ["image.png.zoom-smooth-5.mp4"],
             )
 
     def test_preprocess_video_rejects_material_outside_local_videos(self):

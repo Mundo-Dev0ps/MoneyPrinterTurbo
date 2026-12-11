@@ -758,6 +758,7 @@ class TestMaterialTlsVerification(unittest.TestCase):
                     "app.services.material.requests.get", return_value=fake_response
                 ) as get,
                 patch("app.services.material.VideoFileClip", FakeVideoFileClip),
+                patch("app.services.material.material_upload._validate_video"),
             ):
                 video_path = material.save_video(
                     "https://example.com/video.mp4?token=abc", save_dir=temp_dir
@@ -809,6 +810,7 @@ class TestMaterialTlsVerification(unittest.TestCase):
                     "app.services.material.requests.get", return_value=response
                 ) as get,
                 patch("app.services.material.VideoFileClip", FakeVideoFileClip),
+                patch("app.services.material.material_upload._validate_video"),
             ):
                 video_path = material.save_video(
                     "https://example.com/large.mp4", save_dir=temp_dir
@@ -847,6 +849,7 @@ class TestMaterialTlsVerification(unittest.TestCase):
                     return_value=ChunkedResponse(),
                 ),
                 patch("app.services.material.VideoFileClip", FakeVideoFileClip),
+                patch("app.services.material.material_upload._validate_video"),
                 patch.object(material.logger, "info") as info,
             ):
                 video_path = material.save_video(
@@ -919,6 +922,7 @@ class TestMaterialTlsVerification(unittest.TestCase):
                     ],
                 ) as get,
                 patch("app.services.material.VideoFileClip", FakeVideoFileClip),
+                patch("app.services.material.material_upload._validate_video"),
             ):
                 first_path = material.save_video(first_url, save_dir=temp_dir)
                 second_path = material.save_video(second_url, save_dir=temp_dir)
@@ -1016,6 +1020,7 @@ class TestMaterialTlsVerification(unittest.TestCase):
                     ],
                 ) as get,
                 patch("app.services.material.VideoFileClip", FakeVideoFileClip),
+                patch("app.services.material.material_upload._validate_video"),
             ):
                 self.assertEqual(material.save_video(url, save_dir=temp_dir), "")
                 self.assertFalse((Path(temp_dir) / cached_name).exists())

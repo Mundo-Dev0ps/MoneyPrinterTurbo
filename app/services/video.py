@@ -1967,6 +1967,36 @@ def generate_video(
                 words_file = os.path.join(
                     os.path.dirname(subtitle_path), "subtitle.srt.words.json"
                 )
+
+            use_dynamic_karaoke = os.path.exists(words_file)
+
+            if use_dynamic_karaoke:
+                logger.info(
+                    "rendering dynamic word-by-word highlighted subtitles (karaoke style)"
+                )
+                active_color = (
+                    getattr(params, "subtitle_active_color", "#FFE600") or "#FFE600"
+                )
+                inactive_color = params.text_fore_color or "#FFFFFF"
+                stroke_color = params.stroke_color or "#000000"
+                stroke_width = params.stroke_width if params.stroke_width else 6
+
+                karaoke_clips = create_dynamic_karaoke_clips(
+                    words_file=words_file,
+                    font_path=font_path,
+                    font_size=params.font_size,
+                    video_width=video_width,
+                    video_height=video_height,
+                    active_color=active_color,
+                    inactive_color=inactive_color,
+                    stroke_color=stroke_color,
+                    stroke_width=stroke_width,
+                    subtitle_position=params.subtitle_position,
+                    custom_position=params.custom_position,
+                    subtitle_animation=getattr(
+                        params, "subtitle_animation", "pop_spring"
+                    ),
+                )
                 if karaoke_clips:
                     video_clip = video_effects.OpaqueCompositeVideoClip(
                         [video_clip, *karaoke_clips]

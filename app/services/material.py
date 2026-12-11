@@ -22,6 +22,7 @@ from app.config import config
 from app.models.schema import MaterialInfo, VideoAspect, VideoConcatMode
 from app.services import (
     material_cache,
+    material_upload,
     metaso_minimax,
     muapi,
     ofox,
