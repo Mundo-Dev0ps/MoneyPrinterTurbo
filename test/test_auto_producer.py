@@ -932,5 +932,101 @@ class TestAutoProducer(unittest.TestCase):
             self.assertNotIn("editorial_version", t)
 
 
+    @patch("scripts.auto_producer.UploadPostService")
+    def test_publish_topic_video_adds_hashtags_for_tiktok_and_instagram(
+        self, mock_upload_post_cls
+    ):
+        mock_ups = MagicMock()
+        mock_ups.upload_video.return_value = {"success": True, "request_id": "req-ok"}
+        mock_upload_post_cls.return_value = mock_ups
+
+        topic = {
+            "id": "topic_999",
+            "youtube_title": "El terremoto que sepultó Yungay bajo lodo",
+            "script": "Texto de prueba.",
+            "tags": ["shorts", "ciencia", "desastres", "erdivertido"],
+            "video_path": "/tmp/video.mp4",
+        }
+        settings = {
+            "platforms": ["youtube", "instagram", "tiktok"],
+            "user_name": "ErDivertido",
+        }
+
+        res = auto_producer.publish_topic_video(topic, settings)
+        self.assertTrue(res["success"])
+        kwargs = mock_ups.upload_video.call_args.kwargs
+        self.assertEqual(kwargs["platforms"], ["youtube", "instagram", "tiktok"])
+        self.assertIn("#ciencia #desastres #erdivertido", kwargs["title"])
+        self.assertNotIn("#shorts", kwargs["title"].lower())
+        self.assertEqual(
+            kwargs["youtube_extra"]["youtube_title"],
+            "El terremoto que sepultó Yungay bajo lodo",
+        )
+
+    @patch("scripts.auto_producer.time.sleep")
+    @patch("scripts.auto_producer.UploadPostService")
+    def test_publish_topic_video_retries_after_unconfirmed_timeout(
+        self, mock_upload_post_cls, _mock_sleep
+    ):
+        mock_ups = MagicMock()
+        mock_ups.upload_video.side_effect = [
+            {
+                "success": False,
+                "request_id": "req-timeout",
+                "error": "TimeoutError; upload outcome is unconfirmed",
+            },
+            {"success": True, "request_id": "req-retry-ok"},
+        ]
+        mock_ups.check_status.return_value = {"success": False, "error": "404 Not Found"}
+        mock_upload_post_cls.return_value = mock_ups
+
+        topic = {
+            "id": "topic_998",
+            "youtube_title": "El terremoto que hundió Port Royal en 1692",
+            "script": "Texto de prueba.",
+            "tags": ["ciencia"],
+            "video_path": "/tmp/video.mp4",
+        }
+        res = auto_producer.publish_topic_video(
+            topic, {"platforms": ["youtube", "tiktok"], "user_name": "ErDivertido"}
+        )
+        self.assertTrue(res["success"])
+        self.assertEqual(res["request_id"], "req-retry-ok")
+        self.assertEqual(mock_ups.upload_video.call_count, 2)
+        mock_ups.check_status.assert_called_once_with("req-timeout")
+
+    @patch("scripts.auto_producer.time.sleep")
+    @patch("scripts.auto_producer.UploadPostService")
+    def test_publish_topic_video_does_not_reupload_if_status_completed(
+        self, mock_upload_post_cls, _mock_sleep
+    ):
+        mock_ups = MagicMock()
+        mock_ups.upload_video.return_value = {
+            "success": False,
+            "request_id": "req-dup",
+            "error": "TimeoutError; upload outcome is unconfirmed",
+        }
+        mock_ups.check_status.return_value = {
+            "status": "completed",
+            "results": {"tiktok": {"success": True}, "youtube": {"success": True}},
+        }
+        mock_ups._with_platform_outcome.side_effect = lambda r, _p: r
+        mock_upload_post_cls.return_value = mock_ups
+
+        topic = {
+            "id": "topic_997",
+            "youtube_title": "La erupción que envenenó Europa en 1783",
+            "script": "Texto de prueba.",
+            "tags": ["ciencia"],
+            "video_path": "/tmp/video.mp4",
+        }
+        res = auto_producer.publish_topic_video(
+            topic, {"platforms": ["youtube", "tiktok"], "user_name": "ErDivertido"}
+        )
+        self.assertTrue(res["success"])
+        self.assertEqual(res["request_id"], "req-dup")
+        mock_ups.upload_video.assert_called_once()
+
+
 if __name__ == "__main__":
     unittest.main()

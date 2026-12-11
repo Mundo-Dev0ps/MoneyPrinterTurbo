@@ -17,7 +17,8 @@
     "user_name": "ErDivertido",
     "platforms": [
       "youtube",
-      "instagram"
+      "instagram",
+      "tiktok"
     ]
   },
   "topics": [
@@ -4005,7 +4006,105 @@
         "erdivertido"
       ],
       "id": "topic_115",
-      "status": "pending"
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-15T22:36:56.491777",
+      "task_id": "49d8db43-cee1-44bb-acca-b2e831d42f97",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/49d8db43-cee1-44bb-acca-b2e831d42f97/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-15T22:36:04.304Z"
+            },
+            "success": true,
+            "platform_post_id": "vxD_8_f1aSA",
+            "post_url": "https://www.youtube.com/watch?v=vxD_8_f1aSA",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 19501283,
+            "post_title": "El terremoto que incendió Tokio en 1923",
+            "post_caption": "Tokio ardió después del primer temblor. [pause:0.4] En 1923, el terremoto de Kanto, magnitud 7.9, derribó cocinas de carbón y desató incendios en madera apretada. Un tifón avivó las llamas y creó una tormenta de fuego que consumió barrios enteros. La revelación: el suelo blando y los edificios ligeros convirtieron el sismo en una catástrofe térmica.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 26.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "41b47b9f-c75c-4c2e-a150-0db99a5a7783",
+            "request_id_logs": "41b47b9f-c75c-4c2e-a150-0db99a5a7783",
+            "job_id": "b2ccf1ed15074a638cfebd392ca7d2cb",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-15T22:36:51.462Z"
+            },
+            "success": true,
+            "platform_post_id": "18124281733948077",
+            "post_url": "https://www.instagram.com/reel/Dfx3ksCkvH2/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 19501283,
+            "post_title": "El terremoto que incendió Tokio en 1923",
+            "post_caption": "El terremoto que incendió Tokio en 1923",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 26.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "41b47b9f-c75c-4c2e-a150-0db99a5a7783",
+            "request_id_logs": "41b47b9f-c75c-4c2e-a150-0db99a5a7783",
+            "job_id": "b2ccf1ed15074a638cfebd392ca7d2cb",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-15T22:36:51.462Z"
+        },
+        "request_id": "41b47b9f-c75c-4c2e-a150-0db99a5a7783",
+        "success": true
+      }
     },
     {
       "editorial_version": "retention-v1",
@@ -4028,7 +4127,105 @@
         "erdivertido"
       ],
       "id": "topic_119",
-      "status": "pending"
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-16T22:37:24.223919",
+      "task_id": "8b3fe5fa-53a5-4728-a405-507264428429",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/8b3fe5fa-53a5-4728-a405-507264428429/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-16T22:36:21.451Z"
+            },
+            "success": true,
+            "platform_post_id": "SdYH9f0ZTUo",
+            "post_url": "https://www.youtube.com/watch?v=SdYH9f0ZTUo",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 18640354,
+            "post_title": "El terremoto que partió Ciudad de México",
+            "post_caption": "Ciudad de México se partió al amanecer. [pause:0.4] En 1985, un terremoto de magnitud 8.1 frente a las costas de Michoacán sacudió la capital, construida sobre un lago seco. El suelo blando amplificó las ondas y derribó edificios altos. La revelación: la distancia no protegió a la ciudad; el terreno fangoso multiplicó el desastre.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 27.8,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "51a223b4-168c-47c9-aa2e-d242cfe6a822",
+            "request_id_logs": "51a223b4-168c-47c9-aa2e-d242cfe6a822",
+            "job_id": "b300648671bc450c9d0e1902ca58be0c",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-16T22:37:14.485Z"
+            },
+            "success": true,
+            "platform_post_id": "18378710107241851",
+            "post_url": "https://www.instagram.com/reel/Df0cazpgWEr/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 18640354,
+            "post_title": "El terremoto que partió Ciudad de México",
+            "post_caption": "El terremoto que partió Ciudad de México",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 27.8,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "51a223b4-168c-47c9-aa2e-d242cfe6a822",
+            "request_id_logs": "51a223b4-168c-47c9-aa2e-d242cfe6a822",
+            "job_id": "b300648671bc450c9d0e1902ca58be0c",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-16T22:37:14.485Z"
+        },
+        "request_id": "51a223b4-168c-47c9-aa2e-d242cfe6a822",
+        "success": true
+      }
     },
     {
       "editorial_version": "retention-v1",
@@ -4051,7 +4248,105 @@
         "erdivertido"
       ],
       "id": "topic_116",
-      "status": "pending"
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-17T22:36:18.237721",
+      "task_id": "72de0daa-03ea-4bac-8a8d-74238b010f79",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/72de0daa-03ea-4bac-8a8d-74238b010f79/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-17T22:35:35.785Z"
+            },
+            "success": true,
+            "platform_post_id": "vJNqi-5SJlU",
+            "post_url": "https://www.youtube.com/watch?v=vJNqi-5SJlU",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 12048931,
+            "post_title": "El pulpo Dumbo que flota en el abismo",
+            "post_caption": "El pulpo Dumbo flota como un fantasma. [pause:0.4] En la zona abisal, a miles de metros, agita sus aletas y se deja caer sobre presas diminutas. Su cuerpo gelatinoso resiste la presión, pero casi no tiene músculo. Cuando se siente amenazado, despliega una membrana oscura y desaparece en la oscuridad total.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 22.7,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "e04b0ba1-9272-4c2a-9e5f-5351a77ec7cc",
+            "request_id_logs": "e04b0ba1-9272-4c2a-9e5f-5351a77ec7cc",
+            "job_id": "ea4a1fa792b241ec825eca951c7e1232",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-17T22:36:09.274Z"
+            },
+            "success": true,
+            "platform_post_id": "18474639577142762",
+            "post_url": "https://www.instagram.com/reel/Df3BFiRlg7h/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 12048931,
+            "post_title": "El pulpo Dumbo que flota en el abismo",
+            "post_caption": "El pulpo Dumbo que flota en el abismo",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 22.7,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "e04b0ba1-9272-4c2a-9e5f-5351a77ec7cc",
+            "request_id_logs": "e04b0ba1-9272-4c2a-9e5f-5351a77ec7cc",
+            "job_id": "ea4a1fa792b241ec825eca951c7e1232",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-17T22:36:09.274Z"
+        },
+        "request_id": "e04b0ba1-9272-4c2a-9e5f-5351a77ec7cc",
+        "success": true
+      }
     },
     {
       "editorial_version": "retention-v1",
@@ -4074,7 +4369,105 @@
         "erdivertido"
       ],
       "id": "topic_118",
-      "status": "pending"
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-18T22:38:03.853212",
+      "task_id": "6fdaa5ee-e525-4594-bf89-6ed172a68cb8",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/6fdaa5ee-e525-4594-bf89-6ed172a68cb8/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-18T22:37:01.237Z"
+            },
+            "success": true,
+            "platform_post_id": "bScL09pRGpU",
+            "post_url": "https://www.youtube.com/watch?v=bScL09pRGpU",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 23487585,
+            "post_title": "El supervolcán dormido que amenaza Europa",
+            "post_caption": "Bajo Nápoles respira un gigante dormido. [pause:0.4] La caldera de Campi Flegrei se hunde y se eleva con enjambres sísmicos. Sus fumarolas y suelo deformado delatan magma bajo una ciudad densa. Estudios recientes detectan fracturación creciente. La revelación: no es un volcán clásico, sino una caldera urbana que cambia de estado sin gran erupción visible.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 27.5,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "66570cb6-5090-4293-805d-5159252e3299",
+            "request_id_logs": "66570cb6-5090-4293-805d-5159252e3299",
+            "job_id": "5b6fe2b97bc74840a5c2467a69597c6d",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-18T22:37:59.732Z"
+            },
+            "success": true,
+            "platform_post_id": "18111249590241652",
+            "post_url": "https://www.instagram.com/reel/Df5mF7wD8nQ/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 23487585,
+            "post_title": "El supervolcán dormido que amenaza Europa",
+            "post_caption": "El supervolcán dormido que amenaza Europa",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 27.5,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "66570cb6-5090-4293-805d-5159252e3299",
+            "request_id_logs": "66570cb6-5090-4293-805d-5159252e3299",
+            "job_id": "5b6fe2b97bc74840a5c2467a69597c6d",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-18T22:37:59.732Z"
+        },
+        "request_id": "66570cb6-5090-4293-805d-5159252e3299",
+        "success": true
+      }
     },
     {
       "editorial_version": "retention-v1",
@@ -4097,11 +4490,109 @@
         "erdivertido"
       ],
       "id": "topic_120",
-      "status": "pending"
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-19T22:37:26.431439",
+      "task_id": "31fd3ff8-d439-4b3e-bf4e-23420931b2a3",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/31fd3ff8-d439-4b3e-bf4e-23420931b2a3/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-19T22:36:45.270Z"
+            },
+            "success": true,
+            "platform_post_id": "SJUJxYCF7ek",
+            "post_url": "https://www.youtube.com/watch?v=SJUJxYCF7ek",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20300710,
+            "post_title": "El tiburón que vive 400 años en aguas heladas",
+            "post_caption": "Un tiburón nada siglos bajo el hielo. [pause:0.4] El tiburón de Groenlandia crece muy lento y alcanza cuatrocientos años. Habita aguas profundas y frías, donde su carne acumula toxinas y sus ojos albergan parásitos luminosos. La revelación: su longevidad extrema lo convierte en un archivo vivo de contaminantes y cambios climáticos del Ártico.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.0,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "43aaac8d-1246-4a8b-a06c-9f520651fc66",
+            "request_id_logs": "43aaac8d-1246-4a8b-a06c-9f520651fc66",
+            "job_id": "76313b66ea8b4663aa083fe5a055a6bb",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-19T22:37:18.048Z"
+            },
+            "success": true,
+            "platform_post_id": "18142423915616044",
+            "post_url": "https://www.instagram.com/reel/Df8Kz2jD3S-/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20300710,
+            "post_title": "El tiburón que vive 400 años en aguas heladas",
+            "post_caption": "El tiburón que vive 400 años en aguas heladas",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.0,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "43aaac8d-1246-4a8b-a06c-9f520651fc66",
+            "request_id_logs": "43aaac8d-1246-4a8b-a06c-9f520651fc66",
+            "job_id": "76313b66ea8b4663aa083fe5a055a6bb",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-19T22:37:18.048Z"
+        },
+        "request_id": "43aaac8d-1246-4a8b-a06c-9f520651fc66",
+        "success": true
+      }
     },
     {
       "id": "topic_121",
-      "status": "pending",
+      "status": "published",
       "editorial_version": "retention-v1",
       "youtube_title": "El terremoto más violento jamás medido",
       "subject": "Gran terremoto de Valdivia de 1960",
@@ -4120,11 +4611,109 @@
         "misterios",
         "curiosidades",
         "erdivertido"
-      ]
+      ],
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-20T22:39:46.634689",
+      "task_id": "96b754df-4cd7-4de2-836c-86614a50c4db",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/96b754df-4cd7-4de2-836c-86614a50c4db/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-20T22:39:04.089Z"
+            },
+            "success": true,
+            "platform_post_id": "kJrPVhGBKp0",
+            "post_url": "https://www.youtube.com/watch?v=kJrPVhGBKp0",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 43689595,
+            "post_title": "El terremoto más violento jamás medido",
+            "post_caption": "La Tierra se desgarró con furia absoluta. [pause:0.4] En 1960, Valdivia soportó un terremoto de magnitud 9.5 que quebró mil kilómetros de corteza. La energía deformó la costa chilena y desató olas que cruzaron todo el océano Pacífico hasta Japón. La revelación: ningún sismo moderno ha superado jamás esa fractura tectónica colosal.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 31.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "48874774-5fdb-43f9-8f86-aa3673f1d36f",
+            "request_id_logs": "48874774-5fdb-43f9-8f86-aa3673f1d36f",
+            "job_id": "8a3a49b5bff646b09240006834d657f3",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-20T22:39:39.330Z"
+            },
+            "success": true,
+            "platform_post_id": "17913459219594844",
+            "post_url": "https://www.instagram.com/reel/Df-v309ARDR/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 43689595,
+            "post_title": "El terremoto más violento jamás medido",
+            "post_caption": "El terremoto más violento jamás medido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 31.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "48874774-5fdb-43f9-8f86-aa3673f1d36f",
+            "request_id_logs": "48874774-5fdb-43f9-8f86-aa3673f1d36f",
+            "job_id": "8a3a49b5bff646b09240006834d657f3",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-20T22:39:39.330Z"
+        },
+        "request_id": "48874774-5fdb-43f9-8f86-aa3673f1d36f",
+        "success": true
+      }
     },
     {
       "id": "topic_122",
-      "status": "pending",
+      "status": "published",
       "editorial_version": "retention-v1",
       "youtube_title": "La ola gigante que borró catorce países",
       "subject": "Tsunami del océano Índico de 2004",
@@ -4143,11 +4732,109 @@
         "misterios",
         "curiosidades",
         "erdivertido"
-      ]
+      ],
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-21T22:38:49.186954",
+      "task_id": "53556415-43ca-447f-8aa4-8eb29f987cfb",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/53556415-43ca-447f-8aa4-8eb29f987cfb/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-21T22:38:08.141Z"
+            },
+            "success": true,
+            "platform_post_id": "QRw0fpkgyUo",
+            "post_url": "https://www.youtube.com/watch?v=QRw0fpkgyUo",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 33983465,
+            "post_title": "La ola gigante que borró catorce países",
+            "post_caption": "El mar retrocedió antes del impacto mortal. [pause:0.4] En 2004, un megaterremoto de magnitud 9.1 frente a Sumatra levantó el lecho marino y lanzó muros de agua de treinta metros. Arrasó costas en catorce naciones sin aviso previo. La revelación: la ausencia de boyas de alerta temprana convirtió la ola en una tragedia histórica.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 26.67,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "0d53a825-fe4c-49d1-a689-51803130ced1",
+            "request_id_logs": "0d53a825-fe4c-49d1-a689-51803130ced1",
+            "job_id": "0e4909901bff496ab704b97afeae2c29",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-21T22:38:39.685Z"
+            },
+            "success": true,
+            "platform_post_id": "18205642924390521",
+            "post_url": "https://www.instagram.com/reel/DgBUjuuHN8L/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 33983465,
+            "post_title": "La ola gigante que borró catorce países",
+            "post_caption": "La ola gigante que borró catorce países",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 26.67,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "0d53a825-fe4c-49d1-a689-51803130ced1",
+            "request_id_logs": "0d53a825-fe4c-49d1-a689-51803130ced1",
+            "job_id": "0e4909901bff496ab704b97afeae2c29",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-21T22:38:39.685Z"
+        },
+        "request_id": "0d53a825-fe4c-49d1-a689-51803130ced1",
+        "success": true
+      }
     },
     {
       "id": "topic_123",
-      "status": "pending",
+      "status": "published",
       "editorial_version": "retention-v1",
       "youtube_title": "El volcán cuyo estallido ensordeció al mundo",
       "subject": "Erupción cataclísmica de Krakatoa en 1883",
@@ -4166,11 +4853,109 @@
         "misterios",
         "curiosidades",
         "erdivertido"
-      ]
+      ],
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-22T22:37:13.224925",
+      "task_id": "4e3956f9-052c-4b54-bb8a-923c0f9de74a",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/4e3956f9-052c-4b54-bb8a-923c0f9de74a/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-22T22:36:30.588Z"
+            },
+            "success": true,
+            "platform_post_id": "GOd4Or-faYQ",
+            "post_url": "https://www.youtube.com/watch?v=GOd4Or-faYQ",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 17230358,
+            "post_title": "El volcán cuyo estallido ensordeció al mundo",
+            "post_caption": "Una isla volcánica explotó en mil pedazos. [pause:0.4] En 1883, Krakatoa colapsó con cuatro explosiones que liberaron la energía de trece mil bombas atómicas. La detonación se escuchó a cinco mil kilómetros y la onda atmosférica dio cuatro vueltas al planeta. La revelación: el polvo en la estratosfera tiñó los atardeceres mundiales de sangre.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 27.8,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "2f317b92-eacd-46c9-9541-f877d19ccb46",
+            "request_id_logs": "2f317b92-eacd-46c9-9541-f877d19ccb46",
+            "job_id": "b533bf9aa56e4c768f65ec354d5d5eea",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-22T22:37:03.024Z"
+            },
+            "success": true,
+            "platform_post_id": "17886870663691739",
+            "post_url": "https://www.instagram.com/reel/DgD5Ki1n-0_/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 17230358,
+            "post_title": "El volcán cuyo estallido ensordeció al mundo",
+            "post_caption": "El volcán cuyo estallido ensordeció al mundo",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 27.8,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "2f317b92-eacd-46c9-9541-f877d19ccb46",
+            "request_id_logs": "2f317b92-eacd-46c9-9541-f877d19ccb46",
+            "job_id": "b533bf9aa56e4c768f65ec354d5d5eea",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-22T22:37:03.024Z"
+        },
+        "request_id": "2f317b92-eacd-46c9-9541-f877d19ccb46",
+        "success": true
+      }
     },
     {
       "id": "topic_124",
-      "status": "pending",
+      "status": "published",
       "editorial_version": "retention-v1",
       "youtube_title": "El lago que asfixió a un pueblo durmiendo",
       "subject": "Erupción límnica del Lago Nyos en 1986",
@@ -4189,11 +4974,109 @@
         "misterios",
         "curiosidades",
         "erdivertido"
-      ]
+      ],
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-23T22:36:16.946240",
+      "task_id": "cf4cdb99-816b-40fd-a2b0-7c8063f3e84c",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/cf4cdb99-816b-40fd-a2b0-7c8063f3e84c/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-23T22:35:44.810Z"
+            },
+            "success": true,
+            "platform_post_id": "3VBigmfwAq8",
+            "post_url": "https://www.youtube.com/watch?v=3VBigmfwAq8",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 11190698,
+            "post_title": "El lago que asfixió a un pueblo durmiendo",
+            "post_caption": "Una nube invisible mató sin hacer ruido. [pause:0.4] En 1986, el lago Nyos en Camerún liberó cien mil toneladas de dióxido de carbono desde su fondo. El gas denso bajó por valles y sofocó a dos mil personas mientras dormían. La revelación: lagos volcánicos profundos pueden acumular veneno letal sin emitir calor ni humo.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.07,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "c01950a2-d376-4b77-b8ad-3e36e9797154",
+            "request_id_logs": "c01950a2-d376-4b77-b8ad-3e36e9797154",
+            "job_id": "8fa83d4e53274ec8b2d311041afc7d54",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-23T22:36:11.859Z"
+            },
+            "success": true,
+            "platform_post_id": "18017432465986476",
+            "post_url": "https://www.instagram.com/reel/DgGd3u9jZgi/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 11190698,
+            "post_title": "El lago que asfixió a un pueblo durmiendo",
+            "post_caption": "El lago que asfixió a un pueblo durmiendo",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.07,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "c01950a2-d376-4b77-b8ad-3e36e9797154",
+            "request_id_logs": "c01950a2-d376-4b77-b8ad-3e36e9797154",
+            "job_id": "8fa83d4e53274ec8b2d311041afc7d54",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-23T22:36:11.859Z"
+        },
+        "request_id": "c01950a2-d376-4b77-b8ad-3e36e9797154",
+        "success": true
+      }
     },
     {
       "id": "topic_125",
-      "status": "pending",
+      "status": "published",
       "editorial_version": "retention-v1",
       "youtube_title": "El monstruo con ganchos del mar antártico",
       "subject": "Calamar colosal en el océano Austral",
@@ -4212,11 +5095,109 @@
         "misterios",
         "curiosidades",
         "erdivertido"
-      ]
+      ],
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-24T22:36:36.360098",
+      "task_id": "9dd870f6-a4f7-4dc6-81ed-9d6d2570e530",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/9dd870f6-a4f7-4dc6-81ed-9d6d2570e530/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-24T22:36:03.866Z"
+            },
+            "success": true,
+            "platform_post_id": "1gKY-YSXjec",
+            "post_url": "https://www.youtube.com/watch?v=1gKY-YSXjec",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 14394413,
+            "post_title": "El monstruo con ganchos del mar antártico",
+            "post_caption": "Un gigante armado domina el mar helado. [pause:0.4] En las profundidades antárticas acecha el calamar colosal, con ojos de treinta centímetros y tentáculos provistos de ganchos giratorios afilados. Caza peces en oscuridad absoluta bajo presiones aplastantes. La revelación: solo cachalotes con cicatrices profundas demuestran que libran batallas titánicas en el abismo.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 25.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "4d8be182-e0f2-4537-905d-068308e4cd5c",
+            "request_id_logs": "4d8be182-e0f2-4537-905d-068308e4cd5c",
+            "job_id": "2c90c1443dab461394e6453b7c001e3c",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-24T22:36:34.878Z"
+            },
+            "success": true,
+            "platform_post_id": "18012386225781776",
+            "post_url": "https://www.instagram.com/reel/DgJCs9mFNPa/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 14394413,
+            "post_title": "El monstruo con ganchos del mar antártico",
+            "post_caption": "El monstruo con ganchos del mar antártico",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 25.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "4d8be182-e0f2-4537-905d-068308e4cd5c",
+            "request_id_logs": "4d8be182-e0f2-4537-905d-068308e4cd5c",
+            "job_id": "2c90c1443dab461394e6453b7c001e3c",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-24T22:36:34.878Z"
+        },
+        "request_id": "4d8be182-e0f2-4537-905d-068308e4cd5c",
+        "success": true
+      }
     },
     {
       "id": "topic_126",
-      "status": "pending",
+      "status": "published",
       "editorial_version": "retention-v1",
       "youtube_title": "El triple cataclismo que destruyó Lisboa",
       "subject": "Gran terremoto y tsunami de Lisboa de 1755",
@@ -4235,11 +5216,109 @@
         "misterios",
         "curiosidades",
         "erdivertido"
-      ]
+      ],
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-25T22:36:22.524202",
+      "task_id": "82a9b23e-5a4a-40a4-8f96-12476c25e9c9",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/82a9b23e-5a4a-40a4-8f96-12476c25e9c9/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-25T22:35:39.846Z"
+            },
+            "success": true,
+            "platform_post_id": "1lb_M6LSJww",
+            "post_url": "https://www.youtube.com/watch?v=1lb_M6LSJww",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20721314,
+            "post_title": "El triple cataclismo que destruyó Lisboa",
+            "post_caption": "Tres catástrofes seguidas borraron una capital europea. [pause:0.4] En 1755, Lisboa fue sacudida por un megaterremoto de magnitud 8.7. Cuarenta minutos después, un tsunami de diez metros inundó el puerto, y las velas de las iglesias desataron incendios voraces. La revelación: la catástrofe forzó el nacimiento de la sismología moderna.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.67,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "a4c7cb5f-7f4f-48bf-b7a6-441611ab8aa3",
+            "request_id_logs": "a4c7cb5f-7f4f-48bf-b7a6-441611ab8aa3",
+            "job_id": "8cd2832046684842aeaf781d7ef294f0",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-25T22:36:12.939Z"
+            },
+            "success": true,
+            "platform_post_id": "18123396029077696",
+            "post_url": "https://www.instagram.com/reel/DgLndIfOicO/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20721314,
+            "post_title": "El triple cataclismo que destruyó Lisboa",
+            "post_caption": "El triple cataclismo que destruyó Lisboa",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.67,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "a4c7cb5f-7f4f-48bf-b7a6-441611ab8aa3",
+            "request_id_logs": "a4c7cb5f-7f4f-48bf-b7a6-441611ab8aa3",
+            "job_id": "8cd2832046684842aeaf781d7ef294f0",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-25T22:36:12.939Z"
+        },
+        "request_id": "a4c7cb5f-7f4f-48bf-b7a6-441611ab8aa3",
+        "success": true
+      }
     },
     {
       "id": "topic_127",
-      "status": "pending",
+      "status": "published",
       "editorial_version": "retention-v1",
       "youtube_title": "La erupción que dejó al mundo sin verano",
       "subject": "Erupción del volcán Tambora en 1815",
@@ -4258,7 +5337,105 @@
         "misterios",
         "curiosidades",
         "erdivertido"
-      ]
+      ],
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-26T22:36:25.769675",
+      "task_id": "b5295854-9271-4861-9c96-e85b1fe47e30",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/b5295854-9271-4861-9c96-e85b1fe47e30/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-26T22:35:43.789Z"
+            },
+            "success": true,
+            "platform_post_id": "n3eQhVjaMj0",
+            "post_url": "https://www.youtube.com/watch?v=n3eQhVjaMj0",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 26325557,
+            "post_title": "La erupción que dejó al mundo sin verano",
+            "post_caption": "Un volcán apagó el verano del planeta. [pause:0.4] En 1815, la erupción de Tambora expulsó ciento cincuenta kilómetros cúbicos de roca y aerosoles a la atmósfera. Bloqueó la radiación solar y provocó nevadas en junio en América y Europa. La revelación: el enfriamiento global arruinó cosechas enteras y desató la mayor hambruna del siglo.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.5,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "472b25b4-419c-46da-b7ad-b9647a2bc7ac",
+            "request_id_logs": "472b25b4-419c-46da-b7ad-b9647a2bc7ac",
+            "job_id": "4e011c0ab3774b94b7174049119bfd08",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-26T22:36:21.730Z"
+            },
+            "success": true,
+            "platform_post_id": "18140926402631229",
+            "post_url": "https://www.instagram.com/reel/DgOMQ8qhiOa/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 26325557,
+            "post_title": "La erupción que dejó al mundo sin verano",
+            "post_caption": "La erupción que dejó al mundo sin verano",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.5,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "472b25b4-419c-46da-b7ad-b9647a2bc7ac",
+            "request_id_logs": "472b25b4-419c-46da-b7ad-b9647a2bc7ac",
+            "job_id": "4e011c0ab3774b94b7174049119bfd08",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-26T22:36:21.730Z"
+        },
+        "request_id": "472b25b4-419c-46da-b7ad-b9647a2bc7ac",
+        "success": true
+      }
     },
     {
       "editorial_version": "retention-v1",
@@ -4281,7 +5458,105 @@
         "erdivertido"
       ],
       "id": "topic_114",
-      "status": "pending"
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-27T22:36:02.903956",
+      "task_id": "4790c111-7612-4d66-97ff-c065e49794d0",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/4790c111-7612-4d66-97ff-c065e49794d0/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-27T22:35:00.433Z"
+            },
+            "success": true,
+            "platform_post_id": "c0W1bXXJJJw",
+            "post_url": "https://www.youtube.com/watch?v=c0W1bXXJJJw",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 18526312,
+            "post_title": "La cascada de sangre que fluye en la Antártida",
+            "post_caption": "Una cascada roja sangra en la Antártida. [pause:0.4] Bajo el glaciar Taylor, agua salada atrapada millones de años escapa por una grieta y se oxida al contacto con el aire. No es sangre, sino hierro y microbios antiguos que sobreviven sin luz ni oxígeno. Cada chorro revela un ecosistema oculto bajo el hielo.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.13,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "7f1907bb-644d-4035-b2c8-9dffcbd15e99",
+            "request_id_logs": "7f1907bb-644d-4035-b2c8-9dffcbd15e99",
+            "job_id": "59e86c6e9cdf4ad0ac731c9f80579120",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-27T22:35:54.603Z"
+            },
+            "success": true,
+            "platform_post_id": "17931456258439534",
+            "post_url": "https://www.instagram.com/reel/DgQxAuczS3B/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 18526312,
+            "post_title": "La cascada de sangre que fluye en la Antártida",
+            "post_caption": "La cascada de sangre que fluye en la Antártida",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.13,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "7f1907bb-644d-4035-b2c8-9dffcbd15e99",
+            "request_id_logs": "7f1907bb-644d-4035-b2c8-9dffcbd15e99",
+            "job_id": "59e86c6e9cdf4ad0ac731c9f80579120",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-27T22:35:54.603Z"
+        },
+        "request_id": "7f1907bb-644d-4035-b2c8-9dffcbd15e99",
+        "success": true
+      }
     },
     {
       "editorial_version": "retention-v1",
@@ -4304,7 +5579,105 @@
         "erdivertido"
       ],
       "id": "topic_113",
-      "status": "pending"
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-28T22:37:30.246485",
+      "task_id": "667c78a8-76b8-44ef-b2ec-3a193cf50472",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/667c78a8-76b8-44ef-b2ec-3a193cf50472/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-28T22:36:49.136Z"
+            },
+            "success": true,
+            "platform_post_id": "M41kNZJXeDA",
+            "post_url": "https://www.youtube.com/watch?v=M41kNZJXeDA",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20303238,
+            "post_title": "La explosión cósmica que casi perfora la Tierra",
+            "post_caption": "Un destello cósmico cegó los telescopios. [pause:0.4] En 2022, el estallido de rayos gamma más brillante jamás registrado atravesó el universo y saturó sensores en órbita. Nació de una estrella colapsando en un agujero negro, lanzando chorros casi a la velocidad de la luz. Aunque duró minutos, su resplandor reveló colisiones extremas imposibles de reproducir.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 25.23,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "effe2443-1be8-498b-94cd-393d350f8805",
+            "request_id_logs": "effe2443-1be8-498b-94cd-393d350f8805",
+            "job_id": "c6706f4c84564282b59763baf05ab7c9",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-28T22:37:24.992Z"
+            },
+            "success": true,
+            "platform_post_id": "18175240276459554",
+            "post_url": "https://www.instagram.com/reel/DgTV-K4hfDg/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20303238,
+            "post_title": "La explosión cósmica que casi perfora la Tierra",
+            "post_caption": "La explosión cósmica que casi perfora la Tierra",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 25.23,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "effe2443-1be8-498b-94cd-393d350f8805",
+            "request_id_logs": "effe2443-1be8-498b-94cd-393d350f8805",
+            "job_id": "c6706f4c84564282b59763baf05ab7c9",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-28T22:37:24.992Z"
+        },
+        "request_id": "effe2443-1be8-498b-94cd-393d350f8805",
+        "success": true
+      }
     },
     {
       "editorial_version": "retention-v1",
@@ -4327,6 +5700,1546 @@
         "erdivertido"
       ],
       "id": "topic_117",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-29T22:37:29.166802",
+      "task_id": "4961e730-bb90-4b92-9c14-ab26654bf53b",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/4961e730-bb90-4b92-9c14-ab26654bf53b/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-29T22:36:36.417Z"
+            },
+            "success": true,
+            "platform_post_id": "KFRm3U4rf7w",
+            "post_url": "https://www.youtube.com/watch?v=KFRm3U4rf7w",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 19659241,
+            "post_title": "La estrella de Tabby y su luz inexplicable",
+            "post_caption": "Una estrella pierde luz sin explicación. [pause:0.4] KIC 8462852, llamada estrella de Tabby, muestra caídas irregulares de brillo de hasta veintidós por ciento. Nubes de polvo, fragmentos cometarios o un disco asimétrico podrían bloquearla. Aun así, ningún modelo reproduce todas sus bajadas. La revelación es un sistema estelar joven con escombros que desafían los patrones conocidos.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 29.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "0c74813e-335b-4b25-8a4c-b011ce57d302",
+            "request_id_logs": "0c74813e-335b-4b25-8a4c-b011ce57d302",
+            "job_id": "15aaa64987e24dd281f76fc2bdb3c36a",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-29T22:37:28.377Z"
+            },
+            "success": true,
+            "platform_post_id": "18098373179180109",
+            "post_url": "https://www.instagram.com/reel/DgV6yCUMTyO/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 19659241,
+            "post_title": "La estrella de Tabby y su luz inexplicable",
+            "post_caption": "La estrella de Tabby y su luz inexplicable",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 29.4,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "0c74813e-335b-4b25-8a4c-b011ce57d302",
+            "request_id_logs": "0c74813e-335b-4b25-8a4c-b011ce57d302",
+            "job_id": "15aaa64987e24dd281f76fc2bdb3c36a",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-29T22:37:28.377Z"
+        },
+        "request_id": "0c74813e-335b-4b25-8a4c-b011ce57d302",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "La erupción que borró una ciudad en minutos",
+      "subject": "Erupción del Monte Pelée y destrucción de Saint-Pierre en 1902",
+      "category": "Catástrofes Históricas",
+      "script": "Saint-Pierre parecía segura bajo su volcán. [pause:0.4] En 1902, el Monte Pelée lanzó una nube ardiente que bajó a 600 grados y arrasó la ciudad en minutos. Solo un prisionero sobrevivió en su celda. La erupción reveló que las nubes piroclásticas pueden viajar más rápido que cualquier huida.",
+      "search_terms": [
+        "volcano pyroclastic flow destroying city",
+        "saint pierre martinique eruption 1902 ruins",
+        "people fleeing volcanic ash cloud street",
+        "burning caribbean town volcanic eruption night",
+        "lone prisoner surviving volcanic eruption cell"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_128",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-11-30T22:34:51.986082",
+      "task_id": "c0f83fbd-b9a1-457b-a27e-0ff303c272ce",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/c0f83fbd-b9a1-457b-a27e-0ff303c272ce/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-30T22:34:19.042Z"
+            },
+            "success": true,
+            "platform_post_id": "YCNfpH0_Oos",
+            "post_url": "https://www.youtube.com/watch?v=YCNfpH0_Oos",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 10400321,
+            "post_title": "La erupción que borró una ciudad en minutos",
+            "post_caption": "Saint-Pierre parecía segura bajo su volcán. [pause:0.4] En 1902, el Monte Pelée lanzó una nube ardiente que bajó a 600 grados y arrasó la ciudad en minutos. Solo un prisionero sobrevivió en su celda. La erupción reveló que las nubes piroclásticas pueden viajar más rápido que cualquier huida.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 20.3,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "4cb4de77-ce5e-48b9-8df2-2c739cc62fc1",
+            "request_id_logs": "4cb4de77-ce5e-48b9-8df2-2c739cc62fc1",
+            "job_id": "660ade7273dd4e2fa5f95e6b3ca16c09",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-11-30T22:34:51.434Z"
+            },
+            "success": true,
+            "platform_post_id": "18103148084553683",
+            "post_url": "https://www.instagram.com/reel/DgYfRgMtsly/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 10400321,
+            "post_title": "La erupción que borró una ciudad en minutos",
+            "post_caption": "La erupción que borró una ciudad en minutos",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 20.3,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "4cb4de77-ce5e-48b9-8df2-2c739cc62fc1",
+            "request_id_logs": "4cb4de77-ce5e-48b9-8df2-2c739cc62fc1",
+            "job_id": "660ade7273dd4e2fa5f95e6b3ca16c09",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-11-30T22:34:51.434Z"
+        },
+        "request_id": "4cb4de77-ce5e-48b9-8df2-2c739cc62fc1",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El terremoto que mató a 250.000 en Antioquía",
+      "subject": "Terremoto de Antioquía de 526",
+      "category": "Megaterremotos & Sismos",
+      "script": "Antioquía era la joya del Imperio Bizantino. [pause:0.4] En el año 526, un terremoto sacudió la ciudad durante una multitud de visitantes. Los edificios colapsaron y un incendio posterior consumió lo que quedaba. Las estimaciones hablan de hasta 250.000 muertos, una de las mayores catástrofes sísmicas de la historia.",
+      "search_terms": [
+        "ancient earthquake collapsing city buildings",
+        "byzantine antioch earthquake ruins crowd",
+        "stone buildings collapsing dust earthquake",
+        "fire burning ancient city ruins night",
+        "historical earthquake mass casualties ruins"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_129",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-01T22:36:59.356553",
+      "task_id": "b9783c59-9278-45ab-8466-7e651f1c71c4",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/b9783c59-9278-45ab-8466-7e651f1c71c4/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-01T22:35:26.181Z"
+            },
+            "success": true,
+            "platform_post_id": "rkNbH5mK2DQ",
+            "post_url": "https://www.youtube.com/watch?v=rkNbH5mK2DQ",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 17063565,
+            "post_title": "El terremoto que mató a 250.000 en Antioquía",
+            "post_caption": "Antioquía era la joya del Imperio Bizantino. [pause:0.4] En el año 526, un terremoto sacudió la ciudad durante una multitud de visitantes. Los edificios colapsaron y un incendio posterior consumió lo que quedaba. Las estimaciones hablan de hasta 250.000 muertos, una de las mayores catástrofes sísmicas de la historia.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.77,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "44f5ba69-e9b1-48ac-b313-422ca3eec947",
+            "request_id_logs": "44f5ba69-e9b1-48ac-b313-422ca3eec947",
+            "job_id": "0b93be9ed59143fd99aa022c666b3ca2",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-01T22:36:50.199Z"
+            },
+            "success": true,
+            "platform_post_id": "18229737187338630",
+            "post_url": "https://www.instagram.com/reel/DgbEStph73v/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 17063565,
+            "post_title": "El terremoto que mató a 250.000 en Antioquía",
+            "post_caption": "El terremoto que mató a 250.000 en Antioquía",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.77,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "44f5ba69-e9b1-48ac-b313-422ca3eec947",
+            "request_id_logs": "44f5ba69-e9b1-48ac-b313-422ca3eec947",
+            "job_id": "0b93be9ed59143fd99aa022c666b3ca2",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-01T22:36:50.199Z"
+        },
+        "request_id": "44f5ba69-e9b1-48ac-b313-422ca3eec947",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "La inundación que mató a dos millones en China",
+      "subject": "Inundación del Río Amarillo de 1887",
+      "category": "Catástrofes Históricas",
+      "script": "El río Amarillo se desbordó sin aviso. [pause:0.4] En 1887, lluvias extremas rompieron los diques y el agua sepultó pueblos enteros en China. La inundación destruyó cosechas, dejó campos envenenados y provocó hambrunas. Las cifras históricas estiman hasta dos millones de muertos, la inundación más letal jamás documentada.",
+      "search_terms": [
+        "massive river flood swallowing chinese villages",
+        "yellow river levee breach muddy water",
+        "flooded chinese farmland destroyed crops",
+        "families fleeing floodwater rural china",
+        "historical flood survivors muddy ruins"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_130",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-02T22:37:42.079141",
+      "task_id": "9c911d93-f3fb-4489-b95f-c71cded66aca",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/9c911d93-f3fb-4489-b95f-c71cded66aca/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-02T22:36:49.015Z"
+            },
+            "success": true,
+            "platform_post_id": "7voGkOMPo9k",
+            "post_url": "https://www.youtube.com/watch?v=7voGkOMPo9k",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20134575,
+            "post_title": "La inundación que mató a dos millones en China",
+            "post_caption": "El río Amarillo se desbordó sin aviso. [pause:0.4] En 1887, lluvias extremas rompieron los diques y el agua sepultó pueblos enteros en China. La inundación destruyó cosechas, dejó campos envenenados y provocó hambrunas. Las cifras históricas estiman hasta dos millones de muertos, la inundación más letal jamás documentada.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 26.57,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "e123a91c-db20-49d8-bb4a-cb77adbf9a9e",
+            "request_id_logs": "e123a91c-db20-49d8-bb4a-cb77adbf9a9e",
+            "job_id": "a5ef3f7ad1ab4b5091534175db8bf2db",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-02T22:37:39.971Z"
+            },
+            "success": true,
+            "platform_post_id": "18113450318579515",
+            "post_url": "https://www.instagram.com/reel/DgdpM7uzntX/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 20134575,
+            "post_title": "La inundación que mató a dos millones en China",
+            "post_caption": "La inundación que mató a dos millones en China",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 26.57,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "e123a91c-db20-49d8-bb4a-cb77adbf9a9e",
+            "request_id_logs": "e123a91c-db20-49d8-bb4a-cb77adbf9a9e",
+            "job_id": "a5ef3f7ad1ab4b5091534175db8bf2db",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-02T22:37:39.971Z"
+        },
+        "request_id": "e123a91c-db20-49d8-bb4a-cb77adbf9a9e",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El huracán que borró Galveston del mapa",
+      "subject": "Huracán de Galveston de 1900",
+      "category": "Catástrofes Históricas",
+      "script": "Galveston confió en que el mar no subiría. [pause:0.4] En 1900, un huracán llegó sin alerta moderna y empujó una marejada que cubrió la isla. Las casas de madera se desintegraron y miles quedaron atrapados. El desastre mató a más de 6.000 personas y obligó a construir el primer muro de contención de la ciudad.",
+      "search_terms": [
+        "hurricane storm surge destroying coastal town",
+        "galveston 1900 hurricane flooded houses",
+        "wooden houses collapsing hurricane winds",
+        "people trapped floodwater hurricane night",
+        "19th century hurricane rescue ruins"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_131",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-03T22:36:32.944496",
+      "task_id": "445a2c06-f59c-42dd-b246-7d0808aef518",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/445a2c06-f59c-42dd-b246-7d0808aef518/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-03T22:35:18.160Z"
+            },
+            "success": true,
+            "platform_post_id": "aC99szTcya8",
+            "post_url": "https://www.youtube.com/watch?v=aC99szTcya8",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 21935939,
+            "post_title": "El huracán que borró Galveston del mapa",
+            "post_caption": "Galveston confió en que el mar no subiría. [pause:0.4] En 1900, un huracán llegó sin alerta moderna y empujó una marejada que cubrió la isla. Las casas de madera se desintegraron y miles quedaron atrapados. El desastre mató a más de 6.000 personas y obligó a construir el primer muro de contención de la ciudad.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 22.1,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "490cfab4-b228-408a-9b66-c7fcea6b954f",
+            "request_id_logs": "490cfab4-b228-408a-9b66-c7fcea6b954f",
+            "job_id": "a48d322464364bbaaf7e948a52c0e2ec",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-03T22:36:23.471Z"
+            },
+            "success": true,
+            "platform_post_id": "17905630479611857",
+            "post_url": "https://www.instagram.com/reel/DggN1c6Rtxd/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 21935939,
+            "post_title": "El huracán que borró Galveston del mapa",
+            "post_caption": "El huracán que borró Galveston del mapa",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 22.1,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "490cfab4-b228-408a-9b66-c7fcea6b954f",
+            "request_id_logs": "490cfab4-b228-408a-9b66-c7fcea6b954f",
+            "job_id": "a48d322464364bbaaf7e948a52c0e2ec",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-03T22:36:23.471Z"
+        },
+        "request_id": "490cfab4-b228-408a-9b66-c7fcea6b954f",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El volcán que sepultó una ciudad en lodo",
+      "subject": "Erupción del Nevado del Ruiz y lahar de Armero en 1985",
+      "category": "Catástrofes Históricas",
+      "script": "Armero creyó que el peligro había pasado. [pause:0.4] En 1985, el Nevado del Ruiz expulsó ceniza que derritió parte de su glaciar. Un lahar de lodo y roca descendió por los valles y alcanzó la ciudad de noche. Más de 23.000 personas murieron; la mayoría pudo haberse salvado con una alerta a tiempo.",
+      "search_terms": [
+        "volcanic mudflow burying city night",
+        "lahar rushing down volcano valley",
+        "armero colombia volcanic disaster ruins",
+        "rescue workers searching volcanic mud",
+        "glacier melt triggering volcanic lahar"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_132",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-04T22:36:02.202013",
+      "task_id": "08f7f417-5c1f-4862-99e1-92124b6c2835",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/08f7f417-5c1f-4862-99e1-92124b6c2835/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-04T22:35:09.327Z"
+            },
+            "success": true,
+            "platform_post_id": "G22Dhmf_Uzo",
+            "post_url": "https://www.youtube.com/watch?v=G22Dhmf_Uzo",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 23164586,
+            "post_title": "El volcán que sepultó una ciudad en lodo",
+            "post_caption": "Armero creyó que el peligro había pasado. [pause:0.4] En 1985, el Nevado del Ruiz expulsó ceniza que derritió parte de su glaciar. Un lahar de lodo y roca descendió por los valles y alcanzó la ciudad de noche. Más de 23.000 personas murieron; la mayoría pudo haberse salvado con una alerta a tiempo.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 21.43,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "b7f6ca01-ec4f-4a23-a34b-82fe930f6bcb",
+            "request_id_logs": "b7f6ca01-ec4f-4a23-a34b-82fe930f6bcb",
+            "job_id": "4bed62926fb648c59210d1251ba99725",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-04T22:36:01.986Z"
+            },
+            "success": true,
+            "platform_post_id": "18116658293181862",
+            "post_url": "https://www.instagram.com/reel/DgiylhCJ_vP/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 23164586,
+            "post_title": "El volcán que sepultó una ciudad en lodo",
+            "post_caption": "El volcán que sepultó una ciudad en lodo",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 21.43,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "b7f6ca01-ec4f-4a23-a34b-82fe930f6bcb",
+            "request_id_logs": "b7f6ca01-ec4f-4a23-a34b-82fe930f6bcb",
+            "job_id": "4bed62926fb648c59210d1251ba99725",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-04T22:36:01.986Z"
+        },
+        "request_id": "b7f6ca01-ec4f-4a23-a34b-82fe930f6bcb",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El sismo que hizo desaparecer aldeas enteras",
+      "subject": "Terremoto de Haiyuan de 1920",
+      "category": "Megaterremotos & Sismos",
+      "script": "Los pueblos de Haiyuan desaparecieron bajo tierra. [pause:0.4] En 1920, un terremoto de magnitud 7,8 sacudió la región y desató miles de deslizamientos. El suelo de loess colapsó y sepultó aldeas completas. Murieron más de 270.000 personas, y el paisaje quedó marcado por grietas y montañas de escombros.",
+      "search_terms": [
+        "earthquake landslide burying village china",
+        "deep cracks opening loess plateau",
+        "collapsed cave homes earthquake ruins",
+        "mountainside landslide dust earthquake",
+        "historical china earthquake survivor rescue"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_133",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-05T22:36:34.393848",
+      "task_id": "9d4d7460-2a84-46d3-8306-b9f32bcaefc5",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/9d4d7460-2a84-46d3-8306-b9f32bcaefc5/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-05T22:35:52.306Z"
+            },
+            "success": true,
+            "platform_post_id": "6oGph-0rNAk",
+            "post_url": "https://www.youtube.com/watch?v=6oGph-0rNAk",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 23583644,
+            "post_title": "El sismo que hizo desaparecer aldeas enteras",
+            "post_caption": "Los pueblos de Haiyuan desaparecieron bajo tierra. [pause:0.4] En 1920, un terremoto de magnitud 7,8 sacudió la región y desató miles de deslizamientos. El suelo de loess colapsó y sepultó aldeas completas. Murieron más de 270.000 personas, y el paisaje quedó marcado por grietas y montañas de escombros.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 25.97,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "dd1aba05-4f2c-4277-8108-cfd29f176ad1",
+            "request_id_logs": "dd1aba05-4f2c-4277-8108-cfd29f176ad1",
+            "job_id": "d159eb3eeab84a2ba4a3c8055be31822",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-05T22:36:26.934Z"
+            },
+            "success": true,
+            "platform_post_id": "18000281196105929",
+            "post_url": "https://www.instagram.com/reel/DglXbb_pCqn/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 23583644,
+            "post_title": "El sismo que hizo desaparecer aldeas enteras",
+            "post_caption": "El sismo que hizo desaparecer aldeas enteras",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 25.97,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "dd1aba05-4f2c-4277-8108-cfd29f176ad1",
+            "request_id_logs": "dd1aba05-4f2c-4277-8108-cfd29f176ad1",
+            "job_id": "d159eb3eeab84a2ba4a3c8055be31822",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-05T22:36:26.934Z"
+        },
+        "request_id": "dd1aba05-4f2c-4277-8108-cfd29f176ad1",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El incendio que creó su propio tornado de fuego",
+      "subject": "Incendio de Peshtigo de 1871",
+      "category": "Catástrofes Históricas",
+      "script": "Peshtigo ardió mientras todos miraban Chicago. [pause:0.4] En 1871, un incendio forestal creó un tornado de fuego que avanzó a gran velocidad. La ciudad de madera se convirtió en ceniza en menos de una hora. Murieron más de 1.500 personas, aunque el desastre quedó opacado por el Gran Incendio de Chicago.",
+      "search_terms": [
+        "fire tornado burning forest town",
+        "peshtigo fire 1871 wooden town destruction",
+        "wildfire flames racing through forest night",
+        "people fleeing firestorm smoke darkness",
+        "ash covered survivors burning town ruins"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_134",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-06T22:35:47.134305",
+      "task_id": "b7c80809-4a86-40f0-9e11-a00282dc5ec1",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/b7c80809-4a86-40f0-9e11-a00282dc5ec1/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-06T22:34:54.267Z"
+            },
+            "success": true,
+            "platform_post_id": "RqUFTNwRp_0",
+            "post_url": "https://www.youtube.com/watch?v=RqUFTNwRp_0",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 14090429,
+            "post_title": "El incendio que creó su propio tornado de fuego",
+            "post_caption": "Peshtigo ardió mientras todos miraban Chicago. [pause:0.4] En 1871, un incendio forestal creó un tornado de fuego que avanzó a gran velocidad. La ciudad de madera se convirtió en ceniza en menos de una hora. Murieron más de 1.500 personas, aunque el desastre quedó opacado por el Gran Incendio de Chicago.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.0,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "5f95d23a-83aa-4e76-b6e5-2bf21411c86c",
+            "request_id_logs": "5f95d23a-83aa-4e76-b6e5-2bf21411c86c",
+            "job_id": "377b28a5cbe1412f82dda6449f5ca988",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-06T22:35:37.301Z"
+            },
+            "success": true,
+            "platform_post_id": "17925909423456183",
+            "post_url": "https://www.instagram.com/reel/Dgn8Ip-hNfh/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 14090429,
+            "post_title": "El incendio que creó su propio tornado de fuego",
+            "post_caption": "El incendio que creó su propio tornado de fuego",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 23.0,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "5f95d23a-83aa-4e76-b6e5-2bf21411c86c",
+            "request_id_logs": "5f95d23a-83aa-4e76-b6e5-2bf21411c86c",
+            "job_id": "377b28a5cbe1412f82dda6449f5ca988",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-06T22:35:37.301Z"
+        },
+        "request_id": "5f95d23a-83aa-4e76-b6e5-2bf21411c86c",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El carámbano submarino que congela todo",
+      "subject": "Brinicles: carámbanos submarinos asesinos",
+      "category": "Misterios Abisales",
+      "script": "Bajo el hielo antártico crece un asesino silencioso. [pause:0.4] Es un carámbano submarino llamado brinicle. El agua salada ultra fría desciende y congela todo a su paso, formando una red de hielo que atrapa animales lentos. En horas, el brinicle transforma el fondo marino en una trampa mortal y visible.",
+      "search_terms": [
+        "underwater icicle freezing ocean floor",
+        "brinicle ice finger reaching seafloor",
+        "starfish trapped by underwater ice",
+        "antarctic ice underwater freezing landscape",
+        "deep sea ice formation time lapse"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_135",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-07T22:37:07.616628",
+      "task_id": "f56bc80e-dd7a-4da0-a443-f886c049fe2b",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/f56bc80e-dd7a-4da0-a443-f886c049fe2b/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-07T22:36:14.763Z"
+            },
+            "success": true,
+            "platform_post_id": "0rqqKJiXBws",
+            "post_url": "https://www.youtube.com/watch?v=0rqqKJiXBws",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 16063356,
+            "post_title": "El carámbano submarino que congela todo",
+            "post_caption": "Bajo el hielo antártico crece un asesino silencioso. [pause:0.4] Es un carámbano submarino llamado brinicle. El agua salada ultra fría desciende y congela todo a su paso, formando una red de hielo que atrapa animales lentos. En horas, el brinicle transforma el fondo marino en una trampa mortal y visible.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.43,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "a3882a47-16b4-4d8e-ada9-3da20a7c349d",
+            "request_id_logs": "a3882a47-16b4-4d8e-ada9-3da20a7c349d",
+            "job_id": "3cb0a65605ef4820b718ebf2e4ba1690",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-07T22:36:57.645Z"
+            },
+            "success": true,
+            "platform_post_id": "18063846524592823",
+            "post_url": "https://www.instagram.com/reel/DgqhEAoqWE3/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 16063356,
+            "post_title": "El carámbano submarino que congela todo",
+            "post_caption": "El carámbano submarino que congela todo",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.43,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "a3882a47-16b4-4d8e-ada9-3da20a7c349d",
+            "request_id_logs": "a3882a47-16b4-4d8e-ada9-3da20a7c349d",
+            "job_id": "3cb0a65605ef4820b718ebf2e4ba1690",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-07T22:36:57.645Z"
+        },
+        "request_id": "a3882a47-16b4-4d8e-ada9-3da20a7c349d",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El crustáceo gigante que devora cadáveres",
+      "subject": "Isópodo gigante abisal",
+      "category": "Misterios Abisales",
+      "script": "En la oscuridad abisal, un gigante blindado espera. [pause:0.4] El isópodo gigante puede medir casi medio metro y resistir presión extrema. Se alimenta de restos que caen al fondo, pero puede ayunar durante meses. Su caparazón segmentado y sus ojos grandes lo convierten en un carroñero alienígena del océano profundo.",
+      "search_terms": [
+        "giant deep sea isopod close up",
+        "bathynomus scavenging ocean floor carcass",
+        "armored giant crustacean deep ocean",
+        "deep sea isopod crawling dark seabed",
+        "giant isopod segmented shell detail"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_136",
+      "status": "pending",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "La medusa que enciende luces para pedir ayuda",
+      "subject": "Medusa Atolla y su bioluminiscencia de alarma",
+      "category": "Misterios Abisales",
+      "script": "Una medusa del abismo enciende una alarma luminosa. [pause:0.4] La Atolla wyvillei produce destellos azules en anillos giratorios para atraer depredadores de sus depredadores. Es una defensa contra el ataque de criaturas de la oscuridad. Sus luces pueden verse a metros y convierten el fondo marino en un espectáculo extraño.",
+      "search_terms": [
+        "bioluminescent jellyfish flashing blue deep sea",
+        "atolla jellyfish glowing rings darkness",
+        "deep sea jellyfish bioluminescence close up",
+        "underwater blue light defense mechanism",
+        "alien looking jellyfish drifting abyss"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_137",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-09T22:35:23.880234",
+      "task_id": "40bc98b2-b9b7-47a7-9c0c-efde97f0686a",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/40bc98b2-b9b7-47a7-9c0c-efde97f0686a/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-09T22:34:51.284Z"
+            },
+            "success": true,
+            "platform_post_id": "d3_aUev53MU",
+            "post_url": "https://www.youtube.com/watch?v=d3_aUev53MU",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 9516148,
+            "post_title": "La medusa que enciende luces para pedir ayuda",
+            "post_caption": "Una medusa del abismo enciende una alarma luminosa. [pause:0.4] La Atolla wyvillei produce destellos azules en anillos giratorios para atraer depredadores de sus depredadores. Es una defensa contra el ataque de criaturas de la oscuridad. Sus luces pueden verse a metros y convierten el fondo marino en un espectáculo extraño.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.17,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "0bb8ac87-91e7-4987-84ab-8501bdfbf767",
+            "request_id_logs": "0bb8ac87-91e7-4987-84ab-8501bdfbf767",
+            "job_id": "c7cb54d5c4ce4d67a8a00664b4f1b213",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-09T22:35:23.601Z"
+            },
+            "success": true,
+            "platform_post_id": "18139021357673217",
+            "post_url": "https://www.instagram.com/reel/DgvqfVDtb8I/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 9516148,
+            "post_title": "La medusa que enciende luces para pedir ayuda",
+            "post_caption": "La medusa que enciende luces para pedir ayuda",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 24.17,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "0bb8ac87-91e7-4987-84ab-8501bdfbf767",
+            "request_id_logs": "0bb8ac87-91e7-4987-84ab-8501bdfbf767",
+            "job_id": "c7cb54d5c4ce4d67a8a00664b4f1b213",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-09T22:35:23.601Z"
+        },
+        "request_id": "0bb8ac87-91e7-4987-84ab-8501bdfbf767",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El terremoto que incendió San Francisco en 1906",
+      "subject": "Terremoto de San Francisco de 1906 y los incendios posteriores",
+      "category": "Megaterremotos & Sismos",
+      "script": "San Francisco ardió tras el sismo. [pause:0.4] Las tuberías rotas dejaron sin agua a los bomberos mientras las llamas cruzaban la ciudad. El fuego arrasó quinientas manzanas y mató a más de tres mil personas. San Francisco fue reconstruida lentamente sobre sus propias cenizas humeantes y oscuras.",
+      "search_terms": [
+        "san francisco earthquake fire ruins",
+        "1906 earthquake street collapse smoke",
+        "historic fire burning city ruins",
+        "rescue workers rubble san francisco",
+        "old archive earthquake destruction footage"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_138",
+      "status": "published",
+      "voice_used": "gemini:Charon-Informative",
+      "voice_fallback": false,
+      "rendered_at": "2026-12-10T22:35:59.224019",
+      "task_id": "04fa5192-09b7-45b9-b024-2a7d05a9962a",
+      "video_path": "/MoneyPrinterTurbo/storage/tasks/04fa5192-09b7-45b9-b024-2a7d05a9962a/final-1.mp4",
+      "upload_result": {
+        "status": "completed",
+        "completed": 2,
+        "total": 2,
+        "results": [
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "youtube",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-10T22:35:16.388Z"
+            },
+            "success": true,
+            "platform_post_id": "6I-CJZz3lKg",
+            "post_url": "https://www.youtube.com/watch?v=6I-CJZz3lKg",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 16718569,
+            "post_title": "El terremoto que incendió San Francisco en 1906",
+            "post_caption": "San Francisco ardió tras el sismo. [pause:0.4] Las tuberías rotas dejaron sin agua a los bomberos mientras las llamas cruzaban la ciudad. El fuego arrasó quinientas manzanas y mató a más de tres mil personas. San Francisco fue reconstruida lentamente sobre sus propias cenizas humeantes y oscuras.\n\n#shorts #ciencia #misterios #curiosidades #erdivertido",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 21.8,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "4f6f3173-e93d-4252-b7d7-1c981d53923b",
+            "request_id_logs": "4f6f3173-e93d-4252-b7d7-1c981d53923b",
+            "job_id": "dfe2925878904045afbc1a836e919075",
+            "request_total_platforms": 2
+          },
+          {
+            "user_email": "jonathanstivenvelasco@gmail.com",
+            "profile_username": "ErDivertido",
+            "platform": "instagram",
+            "media_type": "video",
+            "upload_timestamp": {
+              "$date": "2026-12-10T22:35:53.211Z"
+            },
+            "success": true,
+            "platform_post_id": "18132250507892724",
+            "post_url": "https://www.instagram.com/reel/DgyPV-MBvym/",
+            "error_message": null,
+            "error_signature": null,
+            "error_code": null,
+            "failure_stage": null,
+            "media_size_bytes": 16718569,
+            "post_title": "El terremoto que incendió San Francisco en 1906",
+            "post_caption": "El terremoto que incendió San Francisco en 1906",
+            "is_async": true,
+            "dashboard": false,
+            "source": "api",
+            "client": "python_generic",
+            "client_version": null,
+            "video_was_transcoded": false,
+            "changes": [],
+            "prevalidation_metadata": {
+              "width": 1080,
+              "height": 1920,
+              "fps": 30.0,
+              "duration": 21.8,
+              "container": "mov,mp4,m4a,3gp,3g2,mj2",
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            "target_linkedin_page_id": null,
+            "request_id": "4f6f3173-e93d-4252-b7d7-1c981d53923b",
+            "request_id_logs": "4f6f3173-e93d-4252-b7d7-1c981d53923b",
+            "job_id": "dfe2925878904045afbc1a836e919075",
+            "request_total_platforms": 2
+          }
+        ],
+        "external_id": null,
+        "last_update": {
+          "$date": "2026-12-10T22:35:53.211Z"
+        },
+        "request_id": "4f6f3173-e93d-4252-b7d7-1c981d53923b",
+        "success": true
+      }
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El terremoto que sepultó Yungay bajo lodo",
+      "subject": "Terremoto de Áncash de 1970 y la avalancha que destruyó Yungay",
+      "category": "Megaterremotos & Sismos",
+      "script": "Yungay desapareció bajo hielo y lodo. [pause:0.4] Un terremoto en el Pacífico soltó una avalancha de millones de toneladas. El alud de hielo, roca y lodo sepultó la ciudad y a casi veinte mil personas en minutos. Solo sobrevivieron los que corrieron hacia el cementerio elevado.",
+      "search_terms": [
+        "avalanche burying city andes disaster",
+        "earthquake avalanche yungay snow rubble",
+        "mudslide burying town rescue",
+        "andean avalanche destroying village footage",
+        "glacier avalanche debris mountain disaster"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_139",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El terremoto que hundió Port Royal en 1692",
+      "subject": "Terremoto de Jamaica de 1692 y el hundimiento de Port Royal",
+      "category": "Megaterremotos & Sismos",
+      "script": "Port Royal se hundió en el mar. [pause:0.4] Un terremoto partió la arena y la ciudad pirata cayó bajo las olas. El puerto más rico del Caribe quedó sepultado con casas, barcos y cientos de personas. Los supervivientes construyeron lentamente una nueva ciudad sobre la vieja.",
+      "search_terms": [
+        "port royal sinking earthquake tsunami",
+        "pirate city underwater ruins caribbean",
+        "historic earthquake city collapsing sea",
+        "sunken port royal underwater footage",
+        "caribbean tsunami waves destroying harbor"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_140",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El terremoto que borró Kobe del mapa en 1995",
+      "subject": "Terremoto de Kobe de 1995 y la destrucción urbana",
+      "category": "Megaterremotos & Sismos",
+      "script": "Kobe se rompió en veinte segundos. [pause:0.4] El terremoto de Kobe derribó puentes y autopistas mientras miles de edificios antiguos se desplomaban en segundos. Los bomberos no podían avanzar por calles bloqueadas por escombros. Más de seis mil personas murieron y la ciudad cambió para siempre.",
+      "search_terms": [
+        "kobe earthquake highway collapsed ruins",
+        "city buildings collapsing earthquake night",
+        "rescue teams searching rubble earthquake",
+        "1995 kobe destruction archive footage",
+        "collapsed bridge earthquake smoke fire"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_141",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "La erupción que envenenó Europa en 1783",
+      "subject": "Erupción del volcán Laki en 1783 y la niebla tóxica en Europa",
+      "category": "Secretos Geológicos",
+      "script": "La niebla mató más que la lava. [pause:0.4] En 1783, el volcán Laki expulsó gases tóxicos sobre Islandia y Europa. El ganado murió, las cosechas fallaron y llegó el hambre. La erupción alteró el clima del norte durante meses y causó decenas de miles de muertes.",
+      "search_terms": [
+        "volcanic toxic fog over iceland",
+        "lava fissure erupting toxic smoke",
+        "dead livestock volcanic ash field",
+        "volcanic winter famine historic footage",
+        "iceland eruption crater smoke aerial"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_142",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "La erupción que oscureció el cielo en 1600",
+      "subject": "Erupción del Huaynaputina en 1600 y su impacto climático global",
+      "category": "Secretos Geológicos",
+      "script": "Un volcán borró el verano del mundo. [pause:0.4] En 1600, el Huaynaputina lanzó ceniza sobre los Andes y el cielo se volvió gris durante meses. La cosecha falló en Rusia y millones sufrieron hambruna. Fue la erupción más violenta de Sudamérica histórica y cambió el clima global.",
+      "search_terms": [
+        "volcanic ash falling over andes",
+        "huaynaputina eruption smoke and ash",
+        "volcanic winter crops failing",
+        "historic volcanic eruption dark sky",
+        "peru volcano explosion ash cloud"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_143",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "La erupción que enfrió la Tierra en 1991",
+      "subject": "Erupción del Pinatubo en 1991 y el enfriamiento global temporal",
+      "category": "Secretos Geológicos",
+      "script": "El Pinatubo enfrió el planeta. [pause:0.4] En 1991, la erupción del Pinatubo lanzó una nube de ceniza y azufre hasta la estratosfera. La temperatura global bajó medio grado durante dos años. Miles de evacuados sobrevivieron, pero pueblos enteros quedaron sepultados bajo el barro espeso y ardiente.",
+      "search_terms": [
+        "pinatubo eruption ash cloud village",
+        "volcano erupting lightning ash night",
+        "lahar mudflow burying houses",
+        "evacuation volcanic eruption ash fall",
+        "aerial view pinatubo eruption ash"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_144",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El lago mortal oculto en el fondo del Golfo",
+      "subject": "Lago de salmuera tóxica en el fondo del Golfo de México",
+      "category": "Misterios Abisales",
+      "script": "En el fondo hay un lago mortal. [pause:0.4] No es agua normal, es salmuera cinco veces más salada que el mar. Cualquier criatura que entra queda paralizada casi instantáneamente por falta de oxígeno. Sus bordes parecen un paisaje alienígena completo y conservan animales petrificados durante años.",
+      "search_terms": [
+        "toxic brine pool deep ocean",
+        "underwater lake salt brine close up",
+        "dead fish preserved brine pool",
+        "deep sea alien landscape footage",
+        "submarine brine pool undersea expedition"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_145",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "El pez que camina sobre el fondo abisal",
+      "subject": "Pez trípode abisal que se posa sobre el fondo marino",
+      "category": "Misterios Abisales",
+      "script": "Este pez camina en la oscuridad. [pause:0.4] Sus aletas parecen patas y le permiten posarse sobre el lodo sin gastar energía. Vive a más de dos mil metros, donde la presión aplasta cualquier cuerpo muy frágil. Su rostro inmóvil parece esculpido por un extraño sueño alienígena.",
+      "search_terms": [
+        "tripod fish deep sea walking",
+        "pale deep sea fish close up",
+        "abyssal fish standing on seafloor",
+        "deep ocean pressure creature footage",
+        "alien looking tripod fish swimming"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_146",
+      "status": "pending"
+    },
+    {
+      "editorial_version": "retention-v1",
+      "youtube_title": "Los gusanos gigantes que sobreviven sin sol",
+      "subject": "Gusanos tubícolas gigantes de las fumarolas hidrotermales",
+      "category": "Misterios Abisales",
+      "script": "Estos gusanos viven sin luz solar. [pause:0.4] Se agrupan alrededor de fumarolas hidrotermales que expulsan agua hirviente y venenos mortales. Bacterias dentro de su cuerpo convierten esos químicos en alimento. Así crean un bosque animal blanco y móvil donde la vida parece casi imposible sin sol.",
+      "search_terms": [
+        "giant tube worms hydrothermal vent",
+        "deep sea hydrothermal vent smoke",
+        "tube worms close up underwater",
+        "hydrothermal vent bacteria ecosystem",
+        "deep ocean vent expedition footage"
+      ],
+      "tags": [
+        "shorts",
+        "ciencia",
+        "misterios",
+        "curiosidades",
+        "erdivertido"
+      ],
+      "id": "topic_147",
       "status": "pending"
     }
   ]
