@@ -289,7 +289,22 @@ _THAI_OR_LAO_SENTENCE_SPACE = re.compile(
 )
 # Titles that stand before a name, as in "Mr. Smith", "Dr. Walker" and "Mt. Everest". "St." and
 # "Jr." are left out: they can end a sentence, as in "Our shop is on Main St. We open at 9."
-_TITLE_BEFORE_NAME = re.compile(r"(?<!\w)(?:Mr|Mrs|Ms|Dr|Prof|Mt)$")
+# The second row is Portuguese and Spanish, as in "a Dra. Ana", "la Srta. López" and "Sto. Antônio".
+_TITLE_BEFORE_NAME = re.compile(
+    r"(?<!\w)(?:Mr|Mrs|Ms|Dr|Prof|Mt"
+    r"|Srs|Sres|Sra|Sras|Srta|Srtas|Dra|Dras|Profa|Profas|Sta|Sto|Dña)$"
+)
+# "Sr." is a title before a name in Portuguese and Spanish, as in "O Sr. Silva" and "El Sr.
+# García", but in English it stands after one and can end a sentence: "He met Ken Griffey Sr. He
+# smiled." It counts as a title at the start of a sentence, and after a lowercase word or an article
+# or greeting that starts a sentence. "p. ex." and "p. ej." are "e.g.", and have more after them.
+_PORTUGUESE_OR_SPANISH_ABBREVIATION = re.compile(
+    r"(?:^[^\S\n]*|[.!?…][^\S\n]+"
+    r"|(?<!\w)(?:[a-zß-öø-ÿ]+|O|Ao|Do|El|Al|Del|Caro|Prezado|Estimado|Querido)[^\S\n]+)"
+    r"[\"'“‘«(¿¡]*(?P<sr>Sr\.)(?=[ ])"
+    r"|(?<![\w.])(?P<example>[Pp]\.[ ]?e[xj]\.)(?=[ ])",
+    re.MULTILINE,
+)
 # Brackets that close text before them wherever they stand.
 _CLOSING_BRACKETS = ")]}）］｝」』】》〉"
 # The mark that opens the quotation a closing quote mark closes. A straight quote mark opens
@@ -304,6 +319,14 @@ _SPACES_BEFORE_GUILLEMET = " \u00a0\u202f"
 _SINGLE_CHARACTER_PUNCTUATIONS = frozenset(p for p in const.PUNCTUATIONS if len(p) == 1)
 
 
+def _find_portuguese_or_spanish_dots(s):
+    """Return the positions of the dots in "Sr." before a name and in "p. ex." and "p. ej."."""
+    return {
+        index
+        for match in _PORTUGUESE_OR_SPANISH_ABBREVIATION.finditer(s)
+        for index in range(*match.span("sr" if match["sr"] else "example"))
+        if s[index] == "."
+    }
 def _is_word_character(char):
     return char.isalnum() or char == "_"
 
@@ -377,6 +400,7 @@ def split_string_by_punctuations(s, *, split_thai_and_lao_sentences=True):
     # The quotations still open, so that a quote mark closes the quotation that a comma or a
     # stop split into several lines. A line break ends them.
     open_quotes = {}
+    portuguese_or_spanish_dots = _find_portuguese_or_spanish_dots(s)
     for i in range(len(s)):
         if i < skip_until:
             continue
@@ -420,6 +444,11 @@ def split_string_by_punctuations(s, *, split_thai_and_lao_sentences=True):
             txt += char
             continue
 
+        if i in portuguese_or_spanish_dots:
+            # "O Sr. Silva" and "p. ex. banana" stay in one line: a line break at the dot showed
+            # "O Sr", "p" and "ex" alone as subtitles for a fraction of a second.
+            txt += char
+            continue
         if char == "." and next_char == " " and _TITLE_BEFORE_NAME.search(txt):
             # "Dr. Smith" and "Mt. Everest" stay in one line: the dot of a title before a name
             # ends no sentence, and a line break there showed "Dr" or "Mt" alone as a subtitle.
