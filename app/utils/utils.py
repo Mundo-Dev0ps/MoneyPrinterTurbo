@@ -449,11 +449,14 @@ def split_string_by_punctuations(s, *, split_thai_and_lao_sentences=True):
             # "O Sr", "p" and "ex" alone as subtitles for a fraction of a second.
             txt += char
             continue
-        if char == "." and next_char == " " and _TITLE_BEFORE_NAME.search(txt):
+        # Scripts copied from formatted text can use non-breaking spaces.
+        spaced_period = char == "." and next_char in (" ", "\u00a0", "\u202f")
+        if spaced_period and _TITLE_BEFORE_NAME.search(txt):
             # "Dr. Smith" and "Mt. Everest" stay in one line: the dot of a title before a name
             # ends no sentence, and a line break there showed "Dr" or "Mt" alone as a subtitle.
             txt += char
             continue
+
 
         if char in (":", "：") and previous_char.isdigit() and next_char.isdigit():
             # Edge TTS returns a clock time such as "10:30" or "10：30" as one word, so it is no line break.
