@@ -312,6 +312,48 @@ class TestUploadPostService(unittest.TestCase):
     @patch("app.services.upload_post.os.path.exists", return_value=True)
     @patch("builtins.open", mock_open(read_data=b"fake"))
     @patch("app.services.upload_post.requests.post")
+    def test_background_upload_accepts_rescheduled_and_retryable_with_retry_at(
+        self, mock_post, _exists
+    ):
+        response = _mock_response()
+        response.json.return_value = {
+            "success": True,
+            "request_id": "req-sched",
+            "total_platforms": 2,
+        }
+        mock_post.return_value = response
+
+        for payload in (
+            {"status": "scheduled", "results": []},
+            {"status": "rescheduled", "results": []},
+            {
+                "status": "retryable",
+                "results": [
+                    {
+                        "platform": "youtube",
+                        "success": False,
+                        "error_code": "youtube_project_daily_upload_limit",
+                        "retry_at": "2026-12-27T08:15:00Z",
+                    }
+                ],
+            },
+        ):
+            with self.subTest(status=payload["status"]):
+                with patch.object(
+                    UploadPostService, "check_status", return_value=payload
+                ) as check_status:
+                    result = UploadPostService().upload_video(
+                        "/fake/v.mp4", "Title", platforms=["tiktok", "youtube"]
+                    )
+                self.assertIs(result["success"], True)
+                self.assertIs(result["scheduled"], True)
+                self.assertEqual(result["request_id"], "req-sched")
+                check_status.assert_called_once_with("req-sched")
+
+    @patch("app.services.upload_post.config.app", _CONFIG_BASE)
+    @patch("app.services.upload_post.os.path.exists", return_value=True)
+    @patch("builtins.open", mock_open(read_data=b"fake"))
+    @patch("app.services.upload_post.requests.post")
     def test_background_upload_timeout_keeps_request_id(self, mock_post, _exists):
         response = _mock_response()
         response.json.return_value = {

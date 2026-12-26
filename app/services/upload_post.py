@@ -115,9 +115,47 @@ class UploadPostService:
                     "error": status_result.get("message")
                     or "Upload-Post background upload failed",
                 }
-            if status in {"pending", "queued", "processing", "in_progress"}:
+            if status in {"scheduled", "rescheduled"}:
+                logger.info(
+                    f"Upload-Post job {request_id} accepted with status={status!r}"
+                )
+                return {
+                    **status_result,
+                    "request_id": request_id,
+                    "success": True,
+                    "scheduled": True,
+                }
+            if status == "retryable":
+                results_payload = status_result.get("results")
+                entries = (
+                    results_payload.values()
+                    if isinstance(results_payload, dict)
+                    else results_payload
+                    if isinstance(results_payload, list)
+                    else []
+                )
+                has_retry_at = bool(status_result.get("retry_at")) or any(
+                    isinstance(entry, dict) and entry.get("retry_at")
+                    for entry in entries
+                )
+                if has_retry_at:
+                    logger.info(
+                        f"Upload-Post job {request_id} rescheduled for automatic retry"
+                    )
+                    return {
+                        **status_result,
+                        "request_id": request_id,
+                        "success": True,
+                        "scheduled": True,
+                    }
+                consecutive_errors = 0
+            elif status in {"pending", "queued", "processing", "in_progress"}:
                 consecutive_errors = 0
             else:
+                logger.warning(
+                    f"Upload-Post unexpected status for {request_id}: "
+                    f"status={status!r}, keys={sorted(status_result.keys())}"
+                )
                 consecutive_errors += 1
                 if consecutive_errors >= _MAX_CONSECUTIVE_STATUS_ERRORS:
                     return {

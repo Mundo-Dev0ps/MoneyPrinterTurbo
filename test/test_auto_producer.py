@@ -887,7 +887,7 @@ class TestAutoProducer(unittest.TestCase):
     def test_retention_experiment_topics_are_valid_and_balanced(self):
         data = auto_producer.load_topics_data()
         settings = data.get("schedule_settings", {})
-        self.assertEqual(settings.get("daily_slots"), ["19:30"])
+        self.assertEqual(settings.get("daily_slots"), ["09:00"])
         self.assertEqual(settings.get("voice_name"), "gemini:Charon-Informative")
 
         topics = {t["id"]: t for t in data.get("topics", [])}
