@@ -245,11 +245,13 @@ def run_in_background(func, *args, **kwargs):
 
 
 def time_convert_seconds_to_hmsm(seconds) -> str:
-    hours = int(seconds // 3600)
-    seconds = seconds % 3600
-    minutes = int(seconds // 60)
-    milliseconds = int(seconds * 1000) % 1000
-    seconds = int(seconds % 60)
+    # Round once to whole milliseconds and derive every field from that value.
+    # Truncating float products such as 2.01 * 1000 == 2009.999... wrote cue
+    # boundaries one millisecond early.
+    total_milliseconds = int(round(seconds * 1000))
+    hours, remainder = divmod(total_milliseconds, 3_600_000)
+    minutes, remainder = divmod(remainder, 60_000)
+    seconds, milliseconds = divmod(remainder, 1000)
     return "{:02d}:{:02d}:{:02d},{:03d}".format(hours, minutes, seconds, milliseconds)
 
 
@@ -289,7 +291,22 @@ _THAI_OR_LAO_SENTENCE_SPACE = re.compile(
 )
 # Titles that stand before a name, as in "Mr. Smith", "Dr. Walker" and "Mt. Everest". "St." and
 # "Jr." are left out: they can end a sentence, as in "Our shop is on Main St. We open at 9."
-_TITLE_BEFORE_NAME = re.compile(r"(?<!\w)(?:Mr|Mrs|Ms|Dr|Prof|Mt)$")
+# The second row is Portuguese and Spanish, as in "a Dra. Ana", "la Srta. López" and "Sto. Antônio".
+_TITLE_BEFORE_NAME = re.compile(
+    r"(?<!\w)(?:Mr|Mrs|Ms|Dr|Prof|Mt"
+    r"|Srs|Sres|Sra|Sras|Srta|Srtas|Dra|Dras|Profa|Profas|Sta|Sto|Dña)$"
+)
+# "Sr." is a title before a name in Portuguese and Spanish, as in "O Sr. Silva" and "El Sr.
+# García", but in English it stands after one and can end a sentence: "He met Ken Griffey Sr. He
+# smiled." It counts as a title at the start of a sentence, and after a lowercase word or an article
+# or greeting that starts a sentence. "p. ex." and "p. ej." are "e.g.", and have more after them.
+_PORTUGUESE_OR_SPANISH_ABBREVIATION = re.compile(
+    r"(?:^[^\S\n]*|[.!?…][^\S\n]+"
+    r"|(?<!\w)(?:[a-zß-öø-ÿ]+|O|Ao|Do|El|Al|Del|Caro|Prezado|Estimado|Querido)[^\S\n]+)"
+    r"[\"'“‘«(¿¡]*(?P<sr>Sr\.)(?=[ ])"
+    r"|(?<![\w.])(?P<example>[Pp]\.[ ]?e[xj]\.)(?=[ ])",
+    re.MULTILINE,
+)
 # Brackets that close text before them wherever they stand.
 _CLOSING_BRACKETS = ")]}）］｝」』】》〉"
 # The mark that opens the quotation a closing quote mark closes. A straight quote mark opens
@@ -304,6 +321,14 @@ _SPACES_BEFORE_GUILLEMET = " \u00a0\u202f"
 _SINGLE_CHARACTER_PUNCTUATIONS = frozenset(p for p in const.PUNCTUATIONS if len(p) == 1)
 
 
+def _find_portuguese_or_spanish_dots(s):
+    """Return the positions of the dots in "Sr." before a name and in "p. ex." and "p. ej."."""
+    return {
+        index
+        for match in _PORTUGUESE_OR_SPANISH_ABBREVIATION.finditer(s)
+        for index in range(*match.span("sr" if match["sr"] else "example"))
+        if s[index] == "."
+    }
 def _is_word_character(char):
     return char.isalnum() or char == "_"
 
@@ -377,6 +402,7 @@ def split_string_by_punctuations(s, *, split_thai_and_lao_sentences=True):
     # The quotations still open, so that a quote mark closes the quotation that a comma or a
     # stop split into several lines. A line break ends them.
     open_quotes = {}
+    portuguese_or_spanish_dots = _find_portuguese_or_spanish_dots(s)
     for i in range(len(s)):
         if i < skip_until:
             continue
@@ -420,11 +446,19 @@ def split_string_by_punctuations(s, *, split_thai_and_lao_sentences=True):
             txt += char
             continue
 
-        if char == "." and next_char == " " and _TITLE_BEFORE_NAME.search(txt):
+        if i in portuguese_or_spanish_dots:
+            # "O Sr. Silva" and "p. ex. banana" stay in one line: a line break at the dot showed
+            # "O Sr", "p" and "ex" alone as subtitles for a fraction of a second.
+            txt += char
+            continue
+        # Scripts copied from formatted text can use non-breaking spaces.
+        spaced_period = char == "." and next_char in (" ", "\u00a0", "\u202f")
+        if spaced_period and _TITLE_BEFORE_NAME.search(txt):
             # "Dr. Smith" and "Mt. Everest" stay in one line: the dot of a title before a name
             # ends no sentence, and a line break there showed "Dr" or "Mt" alone as a subtitle.
             txt += char
             continue
+
 
         if char in (":", "：") and previous_char.isdigit() and next_char.isdigit():
             # Edge TTS returns a clock time such as "10:30" or "10：30" as one word, so it is no line break.
@@ -473,9 +507,14 @@ PAUSE_TAG_KEYWORDS = (
     r"пауза|тишина|停顿|暂停|静音|ポーズ|一時停止|無音|일시중지|정지"
 )
 # 匹配所有包含停顿关键词的标签（方括号或圆括号），无论其参数合法与否均匹配，
-# 以确保非法标签（如 [pause: -2s]、[pause: nope]、[pause: 0s]）在合成前被彻底清除而不会泄漏给 TTS
+# 以确保非法标签（如 [pause: -2s]、[pause: nope]、[pause: 0s]）在合成前被彻底清除而不会泄漏给 TTS。
+# 中文输入法会把括号打成全角（）、［］或【】；只认半角时，`（停顿：2秒）` 会被原样朗读。
+# 关键词后不能用 `\b`：中日韩文字和数字都属于 `\w`，`[停顿3秒]` 这种不写冒号的
+# 常见写法会因为没有词边界而漏匹配，标签原文被直接朗读。这里只禁止关键词后
+# 紧跟字母（允许数字），`[paused]`、`[暂停一下]` 这类普通文字仍不会被误判。
 PAUSE_TAG_PATTERN = re.compile(
-    rf"[\[\(]\s*(?:{PAUSE_TAG_KEYWORDS})\b(?:\s*[:：]?\s*([^\]\)]*?))?\s*[\]\)]",
+    rf"[\[\(（［【]\s*(?:{PAUSE_TAG_KEYWORDS})(?![^\W\d])"
+    rf"(?:\s*[:：]?\s*([^\]\)）］】]*?))?\s*[\]\)）］】]",
     re.IGNORECASE,
 )
 
@@ -509,6 +548,28 @@ def remove_pause_tags(text: str) -> str:
     return cleaned.strip()
 
 
+# Marks that Edge TTS returns no audio for when they are the whole request, checked with
+# an English and a Chinese voice. It does speak others: "&" is read as "and" / "和".
+_SILENT_MARKS = frozenset(
+    ".,!?;:\"'()[]{}-~|"
+    "。，！？；：、…·•–—"
+    "“”‘’«»（）【】《》「」『』"
+)
+
+
+def _append_speech_segment(segments: list[tuple[str, Any]], text: str) -> None:
+    """
+    Add the text between two pause tags, unless it only has marks TTS is silent for.
+
+    Such text is left over next to a tag, as in "Thanks [pause: 2s]." or
+    "\"Go home [pause: 1s]\"", or is a separator line such as "---". A request for
+    it alone returns no audio, which fails the whole narration.
+    """
+    text = text.strip()
+    if any(char not in _SILENT_MARKS and not char.isspace() for char in text):
+        segments.append(("speech", text))
+
+
 def parse_script_with_pauses(text: str) -> list[tuple[str, Any]]:
     """
     解析脚本中的文本与停顿标签。
@@ -530,9 +591,7 @@ def parse_script_with_pauses(text: str) -> list[tuple[str, Any]]:
     for match in PAUSE_TAG_PATTERN.finditer(text):
         start, end = match.span()
         if start > last_idx:
-            speech_text = text[last_idx:start].strip()
-            if speech_text:
-                segments.append(("speech", speech_text))
+            _append_speech_segment(segments, text[last_idx:start])
 
         raw_arg = match.group(1)
         if raw_arg is None or not raw_arg.strip():
@@ -589,9 +648,7 @@ def parse_script_with_pauses(text: str) -> list[tuple[str, Any]]:
         last_idx = end
 
     if last_idx < len(text):
-        speech_text = text[last_idx:].strip()
-        if speech_text:
-            segments.append(("speech", speech_text))
+        _append_speech_segment(segments, text[last_idx:])
 
     return segments
 
@@ -717,6 +774,26 @@ def remove_emoji(text: str) -> str:
     text = _EMOJI_KEYCAP_PATTERN.sub(_replace_keycap, text)
     opening_quotes = _find_opening_quotes(text)
     return _EMOJI_PATTERN.sub(lambda match: _replace_emoji(match, opening_quotes), text)
+
+
+# The word that a cut splits: "Tokyo" in "Tok|yo", "don't" in "don|'t" and "$1,000"
+# in "$1|,000". Chinese and Japanese text can be cut after any character. A longer
+# run without spaces is not a word: Thai, for example, puts none between words.
+_LETTER = rf"(?:(?!{_CHINESE_OR_JAPANESE.pattern})\S)"
+_SPLIT_WORD_START = re.compile(
+    rf"(?:^|(?<=\s)|(?<={_CHINESE_OR_JAPANESE.pattern})){_LETTER}{{1,30}}$"
+)
+_SPLIT_WORD_END = re.compile(rf"[^\w\s]?(?!{_CHINESE_OR_JAPANESE.pattern})\w")
+
+
+def cut_at_word(text: str, max_length: int) -> str:
+    """Cut text to max_length characters, leaving out a word that the cut would split."""
+    if len(text) <= max_length:
+        return text
+    cut = text[:max_length]
+    if _SPLIT_WORD_END.match(text, max_length):
+        cut = _SPLIT_WORD_START.sub("", cut).rstrip() or cut
+    return cut.rstrip()
 
 
 def normalize_script_for_subtitle_matching(video_script: str) -> str:

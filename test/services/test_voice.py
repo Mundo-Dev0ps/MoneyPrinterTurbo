@@ -3,6 +3,7 @@ import base64
 import os
 import shutil
 import subprocess
+import unicodedata
 import unittest
 import sys
 import tempfile
@@ -169,6 +170,36 @@ class TestVoiceService(unittest.TestCase):
 
         self.assertGreater(vs.estimate_no_voice_duration(russian_text), 8.0)
         self.assertGreater(vs.estimate_no_voice_duration(arabic_text), 8.0)
+
+    def test_no_voice_duration_counts_accented_words_once(self):
+        """
+        A word with an accent or an apostrophe is one word. Splitting it at that
+        character made German or Vietnamese videos about twice as long.
+        """
+        for text, plain_text in (
+            (
+                "Die schönste Straße führt über die Brücke, während Gäste Kaffee genießen.",
+                "Die schonste Strase fuhrt uber die Brucke, wahrend Gaste Kaffee geniesen.",
+            ),
+            (
+                "Hà Nội là thủ đô của Việt Nam, nổi tiếng với phở và phố cổ.",
+                "Ha Noi la thu do cua Viet Nam, noi tieng voi pho va pho co.",
+            ),
+            (
+                "Los niños jugarán mañana aquí, según explicó también el señor Martínez.",
+                "Los ninos jugaran manana aqui, segun explico tambien el senor Martinez.",
+            ),
+            (
+                "It's what you don't know that's going to hurt, so let\u2019s look closer.",
+                "Its what you dont know thats going to hurt, so lets look closer.",
+            ),
+        ):
+            with self.subTest(text=text):
+                expected = vs.estimate_no_voice_duration(plain_text)
+                self.assertGreater(expected, 3.0)
+                self.assertAlmostEqual(vs.estimate_no_voice_duration(text), expected)
+                decomposed = unicodedata.normalize("NFD", text)
+                self.assertAlmostEqual(vs.estimate_no_voice_duration(decomposed), expected)
 
     def test_generate_silent_audio_rejects_missing_output_file(self):
         """
@@ -1882,6 +1913,45 @@ class TestElevenLabsVoice(unittest.TestCase):
         self.assertNotIn("(pausa", flex_cleaned)
         self.assertNotIn("[pause", flex_cleaned)
 
+    def test_pause_tags_accept_duration_directly_after_cjk_keyword(self):
+        """中日文习惯不写冒号或空格，`[停顿3秒]` 也必须识别为停顿而不是被朗读。"""
+        script = "大家好。[停顿3秒]今天聊聊理财。[ポーズ2秒]最後。[pause2s]End."
+
+        self.assertTrue(utils.has_pause_tags("[暂停2秒]"))
+        self.assertEqual(
+            utils.parse_script_with_pauses(script),
+            [
+                ("speech", "大家好。"),
+                ("pause", 3.0),
+                ("speech", "今天聊聊理财。"),
+                ("pause", 2.0),
+                ("speech", "最後。"),
+                ("pause", 2.0),
+                ("speech", "End."),
+            ],
+        )
+        self.assertNotIn("停顿", utils.remove_pause_tags(script))
+
+        # 关键词后紧跟字母的普通文字仍不是停顿标签。
+        for text in ("[paused]", "(pauses)", "[暂停一下]"):
+            self.assertFalse(utils.has_pause_tags(text), text)
+
+    def test_pause_tags_accept_fullwidth_brackets(self):
+        """中文输入法打出的全角括号也必须是停顿，不能把标签原文读出来。"""
+        samples = (
+            ("（停顿：2秒）你好", [("pause", 2.0), ("speech", "你好")]),
+            ("（pause: 2s）Hi", [("pause", 2.0), ("speech", "Hi")]),
+            ("［pause: 1s］Hi", [("pause", 1.0), ("speech", "Hi")]),
+            ("【pause: 1.5s】Hi", [("pause", 1.5), ("speech", "Hi")]),
+        )
+        for script, expected in samples:
+            with self.subTest(script=script):
+                self.assertEqual(utils.parse_script_with_pauses(script), expected)
+                cleaned = utils.remove_pause_tags(script)
+                self.assertNotIn("停顿", cleaned)
+                self.assertNotIn("pause", cleaned.lower())
+        for text in ("（暂停一下）", "【paused】", "［pauses］"):
+            self.assertFalse(utils.has_pause_tags(text), text)
     def test_concat_audio_files_reads_pcm_in_bounded_chunks(self):
         """Long pause-aware narration should not load each WAV into memory."""
         real_wave_open = vs.wave.open
@@ -2121,6 +2191,55 @@ class TestElevenLabsVoice(unittest.TestCase):
             # 语音字幕应该保持在原本位置，不受结尾静音后移
             self.assertAlmostEqual(result.cues[0].start.total_seconds(), 0.1, places=2)
             self.assertAlmostEqual(result.cues[0].end.total_seconds(), 1.2, places=2)
+
+    def test_marks_next_to_a_pause_tag_are_not_synthesized_alone(self):
+        """Edge TTS returns no audio for a chunk such as ".", which failed the narration.
+
+        It does speak a lone "&", so that chunk must stay.
+        """
+        silent = {".", "。", '"', '."', "---", "）。"}
+        cases = [
+            ("Thanks for watching [pause: 2s].", ["Thanks for watching"], 2.0),
+            ("谢谢大家的观看[停顿: 2秒]。", ["谢谢大家的观看"], 2.0),
+            ('He said: "Go home [pause: 1s]"', ['He said: "Go home'], 1.0),
+            (
+                "Welcome.\n[pause: 1s]\n---\n[pause: 1s]\nLet us begin.",
+                ["Welcome.", "Let us begin."],
+                2.0,
+            ),
+            ("好的（停一下 [pause: 1s]）。", ["好的（停一下"], 1.0),
+            ('He said "stop [pause: 1s]."', ['He said "stop'], 1.0),
+            ("First. [pause: 1s] 2 [pause: 1s] Go!", ["First.", "2", "Go!"], 2.0),
+            ("A [pause: 1s] & [pause: 1s] B.", ["A", "&", "B."], 2.0),
+            ("A [pause: 1s] % [pause: 1s] B.", ["A", "%", "B."], 2.0),
+        ]
+
+        for script, expected_speech, pause_seconds in cases:
+            requests = []
+
+            def fake_single_tts(text, voice_file, **kwargs):
+                requests.append(text)
+                if text in silent:
+                    return None
+                _write_test_wav(voice_file, 1.0)
+                return vs.ensure_legacy_submaker_fields(vs.SubMaker())
+
+            with (
+                self.subTest(script=script),
+                tempfile.TemporaryDirectory() as tmp_dir,
+                patch.object(vs, "_single_tts", side_effect=fake_single_tts),
+            ):
+                result = vs.tts(
+                    text=script,
+                    voice_name="en-US-AriaNeural-Female",
+                    voice_rate=1.0,
+                    voice_file=str(Path(tmp_dir) / "audio.mp3"),
+                )
+                self.assertEqual(requests, expected_speech)
+                self.assertIsNotNone(result)
+                self.assertAlmostEqual(
+                    result.duration, len(expected_speech) + pause_seconds, places=2
+                )
 
     def test_pause_script_with_only_pauses(self):
         """测试脚本只包含停顿标签时的纯静音生成与安全性。"""

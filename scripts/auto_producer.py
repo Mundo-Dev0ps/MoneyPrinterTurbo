@@ -564,7 +564,14 @@ def publish_topic_video(
                 {**status_res, "request_id": req_id, "success": True},
                 target_platforms,
             )
-        if remote_status in {"pending", "queued", "processing", "in_progress"}:
+        if remote_status in {"scheduled", "rescheduled"}:
+            return {
+                **status_res,
+                "request_id": req_id,
+                "success": True,
+                "scheduled": True,
+            }
+        if remote_status in {"pending", "queued", "processing", "in_progress", "retryable"}:
             return ups._wait_for_upload_completion(req_id, target_platforms)
 
     logger.warning(

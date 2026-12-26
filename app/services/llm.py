@@ -1110,9 +1110,8 @@ def _social_language_instruction(language: str | None) -> str:
 
 def _clamp_text(text, max_length: int) -> str:
     value = ("" if text is None else str(text)).strip()
-    if max_length and len(value) > max_length:
-        return value[:max_length].rstrip()
-    return value
+    # The text is published as it is, so it must not end inside a word.
+    return utils.cut_at_word(value, max_length) if max_length else value
 
 
 def _normalize_hashtags(raw, count: int) -> List[str]:
@@ -1224,10 +1223,15 @@ def _parse_social_metadata(response: str, platform: str) -> dict:
 # ("No. 1", "Mr. Smith", "Fig. 3"). "My score is 42." and "option A." still end
 # the sentence. "2.0" has no space after the dot and never reaches this check.
 _SOCIAL_TITLE_ABBREVIATIONS = frozenset(
-    {"no", "fig", "vol", "mr", "mrs", "ms", "dr", "st", "prof", "jr", "sr"}
+    {
+        *("no", "fig", "vol", "mr", "mrs", "ms", "dr", "st", "prof", "jr", "sr"),
+        # Portuguese and Spanish titles: "a Dra. Ana", "la Srta. López", "Sto. Antônio".
+        *("srs", "sres", "sra", "sras", "srta", "srtas", "dra", "dras"),
+        *("profa", "profas", "sta", "sto", "dña"),
+    }
 )
 _SOCIAL_TITLE_BREAK = re.compile(r"(?<=[.!?])\s+|(?<=[。！？])\s*")
-_SOCIAL_TITLE_TOKEN = re.compile(r"[A-Za-z]+$|[0-9]+$")
+_SOCIAL_TITLE_TOKEN = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]+$|[0-9]+$")
 
 
 def _first_social_title_sentence(script: str) -> str:
@@ -1287,6 +1291,8 @@ def generate_social_metadata(
     """
     platform = _resolve_social_platform(platform)
     language = _normalize_social_language(language)
+    # Pause tags are for the narration. Without an LLM the script is the caption.
+    video_script = utils.remove_pause_tags(video_script or "")
     video_subject = _limit_social_text(
         video_subject, MAX_SOCIAL_SUBJECT_LENGTH, "video_subject"
     )

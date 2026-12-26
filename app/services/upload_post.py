@@ -11,6 +11,7 @@ from uuid import uuid4
 import requests
 from loguru import logger
 from app.config import config
+from app.utils import utils
 
 
 _UPLOAD_STATUS_POLL_INTERVAL_SECONDS = 10
@@ -114,9 +115,47 @@ class UploadPostService:
                     "error": status_result.get("message")
                     or "Upload-Post background upload failed",
                 }
-            if status in {"pending", "queued", "processing", "in_progress"}:
+            if status in {"scheduled", "rescheduled"}:
+                logger.info(
+                    f"Upload-Post job {request_id} accepted with status={status!r}"
+                )
+                return {
+                    **status_result,
+                    "request_id": request_id,
+                    "success": True,
+                    "scheduled": True,
+                }
+            if status == "retryable":
+                results_payload = status_result.get("results")
+                entries = (
+                    results_payload.values()
+                    if isinstance(results_payload, dict)
+                    else results_payload
+                    if isinstance(results_payload, list)
+                    else []
+                )
+                has_retry_at = bool(status_result.get("retry_at")) or any(
+                    isinstance(entry, dict) and entry.get("retry_at")
+                    for entry in entries
+                )
+                if has_retry_at:
+                    logger.info(
+                        f"Upload-Post job {request_id} rescheduled for automatic retry"
+                    )
+                    return {
+                        **status_result,
+                        "request_id": request_id,
+                        "success": True,
+                        "scheduled": True,
+                    }
+                consecutive_errors = 0
+            elif status in {"pending", "queued", "processing", "in_progress"}:
                 consecutive_errors = 0
             else:
+                logger.warning(
+                    f"Upload-Post unexpected status for {request_id}: "
+                    f"status={status!r}, keys={sorted(status_result.keys())}"
+                )
                 consecutive_errors += 1
                 if consecutive_errors >= _MAX_CONSECUTIVE_STATUS_ERRORS:
                     return {
@@ -226,7 +265,7 @@ class UploadPostService:
                 data = [
                     ('user', target_user),
                     ('request_id', client_request_id),
-                    ('title', title[:2200]),
+                    ('title', utils.cut_at_word(title, 2200)),
                     ('privacy_level', privacy_level),
                 ]
 
@@ -249,7 +288,7 @@ class UploadPostService:
 
                 if youtube_extra and has_youtube:
                     if "youtube_title" in youtube_extra:
-                        data.append(('youtube_title', youtube_extra["youtube_title"][:100]))
+                        data.append(('youtube_title', utils.cut_at_word(youtube_extra["youtube_title"], 100)))
                     if "youtube_description" in youtube_extra:
                         data.append(('youtube_description', youtube_extra["youtube_description"]))
                     for tag in youtube_extra.get("tags", []):
